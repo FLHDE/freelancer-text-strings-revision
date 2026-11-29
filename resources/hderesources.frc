@@ -20,8 +20,8 @@ S 19     Adjusts the difficulty in terms of how much damage your ship will take.
 
 S 21     Adjusts texture detail.
 
-S 23     FL %d.%d & HDE 0.7.1
-S 24     FL %d.%d & HDE SDK 0.7.1
+S 23     FL %d.%d & HDE 0.8
+S 24     FL %d.%d & HDE SDK 0.8
 
 S 30     You must have a reputation of at least %d%% with the base owners to purchase this.
 
@@ -110,21 +110,18 @@ H 800
 	
 	To play Mission 13 normally, please reinstall \bFreelancer: HD Edition\B and make sure the installer option \bSingle Player mode\B is set to \bStory Mode (default)\B. A save file has been created so that after reinstalling, you can continue where you left off.
 
-
 H 1000
 	\m\b\f04FREELANCER: HD EDITION
-	\l\f03FREELANCER: HD EDITION DEVELOPMENT TEAM\F
+	\l\f03FREELANCER: HD EDITION DEVELOPMENT TEAM AND CONTRIBUTORS\F
 	MOD MANAGEMENT\B
 	BC46
 	
 	\bCONTENT\B
-	BC46
 	Bidza
 	Buck Danny
 	Caenen
 	Callum McGing
 	crosire
-	Daniel Stenberg
 	DAVENAT0R
 	Dege
 	DF
@@ -143,27 +140,33 @@ H 1000
 	Microsoft
 	OutCast
 	Raikkonen
-	RenderG
 	Skotty
 	Thaddeus
 	The Starport
+	Venemon
 	Whiskas T-Mech
 	Why485
-	w0dk4
 	Worldwave
 	XxSARGExX
 	zlib-ng contributors
-	
-	\bSUPPORT AND TESTING\B
+
+	\bTHANKS\B
 	Aingar
 	Bolte
+	Cannon
+	Claude
+	Dev
+	Fox
+	FriendlyFire
 	Gibbon
-	Freelancer: HD Edition Discord Members
 	Laz
+	Rimshot
 	Schmackbolzen
-	Venemon
+	Squaresome
+	Stone-D
 	
 	\bSPECIAL THANKS\B
+	Freelancer: HD Edition Discord Members
 	Freelancer Community
 	
 	
