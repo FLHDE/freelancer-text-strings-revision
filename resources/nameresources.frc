@@ -81,7 +81,7 @@ S 196688 Islay Base
 S 196689 Perth Station
 S 196690 Planet Sprague
 S 196691 Freeport 1
-S 196692 Rï¿½gen Station
+S 196692 Rügen Station
 S 196693 Douglas Station
 S 196694 Baxter Research Station
 S 196695 Cadiz Base
@@ -118,7 +118,7 @@ S 196725 Barrow Base
 S 196726 Dawson Base
 S 196727 Freeport 4
 S 196728 Mactan Base
-S 196729 Planet Curaï¿½ao
+S 196729 Planet Curaçao
 S 196730 Montezuma Base
 S 196731 Ames Research Station
 S 196732 Nome Base
@@ -154,7 +154,7 @@ S 196761 Chugoku Gate Construction Site
 S 196762 Sapporo Station
 S 196763 Kyoto Base
 S 196764 Ryuku Base
-S 196765 Tekagiï¿½s Base
+S 196765 Tekagi’s Base
 S 196766 Planet Manhattan
 S 196767 Planet Pittsburgh
 S 196768 Battleship Missouri
@@ -204,7 +204,7 @@ S 196813 Battleship Westfalen
 S 196814 Vierlande Prison
 S 196815 Alster Shipyard
 S 196816 Altona Station
-S 196817 Lï¿½beck Border Station
+S 196817 Lübeck Border Station
 S 196818 Planet Stuttgart
 S 196819 Planet Baden-Baden
 S 196820 Freiburg Station
@@ -247,7 +247,7 @@ S 196860 Border World Exports
 S 196861 Republican Shipping
 S 196862 Ageira Technologies
 S 196863 Synth Foods, Inc.
-S 196864 Krï¿½ger Minerals
+S 196864 Krüger Minerals
 S 196865 Planetform, Inc.
 S 196866 Interspace Commerce
 S 196867 Universal Shipping
@@ -296,7 +296,7 @@ S 196909 Bowex
 S 196910 Republican
 S 196911 Ageira
 S 196912 Synth Foods
-S 196913 Krï¿½ger
+S 196913 Krüger
 S 196914 Planetform
 S 196915 Interspace
 S 196916 Universal
@@ -497,15 +497,15 @@ S 197142 \ \.
 
 S 197409 Battleship Osiris
 
-S 197509 Kressï¿½ Men
+S 197509 Kress’ Men
 S 197510 \ \.
 S 197511 Fugitive
-S 197512 Quintaineï¿½s Men
+S 197512 Quintaine’s Men
 
 S 197559 Kress
 S 197560 \ \.
 S 197561 Fugitive
-S 197562 Qï¿½s Men
+S 197562 Q’s Men
 
 S 197808 Alpha
 S 197809 Beta
@@ -641,7 +641,7 @@ S 202639 Lake Erie
 S 202640 Lake Superior
 S 202641 Lake Huron
 S 202642 Lake Michigan
-S 202643 Pikeï¿½s Peak
+S 202643 Pike’s Peak
 S 202644 Mt. Rushmore
 S 202645 Mt. Wilson
 S 202646 Mt. Palomar
@@ -915,8 +915,8 @@ S 202913 Weser
 S 202914 Zugspitze
 S 202915 Schwarzwald
 S 202916 Watzmann
-S 202917 Groï¿½glockner
-S 202918 Groï¿½venediger
+S 202917 Großglockner
+S 202918 Großvenediger
 S 202919 Harz
 S 202920 Jura
 S 202921 Wettersteingebirge
@@ -926,7 +926,7 @@ S 202924 Neckar
 S 202925 Oder
 S 202926 Saale
 S 202927 Bodensee
-S 202928 Mï¿½ritz
+S 202928 Müritz
 S 202929 Schweriner
 S 202930 Starnberger
 S 202931 Chiemsee
@@ -956,10 +956,10 @@ S 202954 Ansbach
 S 202955 Bamberg
 S 202956 Erding
 S 202957 Freising
-S 202958 Grafenwï¿½hr
+S 202958 Grafenwöhr
 S 202959 Ingolstadt
 S 202960 Landshut
-S 202961 Mï¿½nchen
+S 202961 München
 S 202962 Passau
 S 202963 Rothenburg
 S 202964 Schwandorf
@@ -974,16 +974,16 @@ S 202972 Garbsen
 S 202973 Hameln
 S 202974 Hannover
 S 202975 Nordenham
-S 202976 Osnabrï¿½ck
+S 202976 Osnabrück
 S 202977 Pattensen
 S 202978 Springe
 S 202979 Wilhelmshaven
-S 202980 Wolfenbï¿½ttel
+S 202980 Wolfenbüttel
 S 202981 Bergheim
 S 202982 Bonn
 S 202983 Dortmund
-S 202984 Dï¿½sseldorf
-S 202985 Kï¿½ln
+S 202984 Düsseldorf
+S 202985 Köln
 S 202986 Lippstadt
 S 202987 Duchroth
 S 202988 Mainz
@@ -991,20 +991,20 @@ S 202989 Trier
 S 202990 Leipzig
 S 202991 Riesa
 S 202992 Ahrensburger
-S 202993 Lï¿½beck
+S 202993 Lübeck
 S 202994 Rendsburg
 S 202995 Sonneberg
 S 202996 Weimar
 S 202997 Wiesbaden
-S 202998 Mï¿½nchen
+S 202998 München
 S 202999 Kiel
 S 203000 Potsdam
 S 203001 Magdeburg
 S 203002 Erfurt
 S 203003 Meiningen
-S 203004 Saarbrï¿½cken
+S 203004 Saarbrücken
 S 203005 Waren
-S 203006 Schï¿½nebeck
+S 203006 Schönebeck
 S 203007 Verden
 
 S 216000 King
@@ -1050,7 +1050,7 @@ S 216203 Battleship Unity
 S 216204 LSF Beta 5
 S 216205 Damaged Transport
 S 216206 Sean Ashcroft
-S 216207 Ashcroftï¿½s Life Pod
+S 216207 Ashcroft’s Life Pod
 S 216208 Unknown
 
 S 216300 Battleship LNS Harmony
@@ -1075,7 +1075,7 @@ S 216318 Gunboat RNC Main
 S 216319 Gunboat RNC Oder
 S 216320 Gunboat RNC Weser
 
-S 216400 Junï¿½ko Zane
+S 216400 Jun’ko Zane
 S 216401 King
 S 216402 Walker
 S 216403 Hacker 1
@@ -1138,7 +1138,7 @@ S 216705 Razor-One
 S 216706 Rheinland Agent
 S 216707 Battleship RNC Schiller
 S 216708 Cruiser RNC Nestor
-S 216709 Cruiser RNC Saarbrï¿½cken
+S 216709 Cruiser RNC Saarbrücken
 S 216710 Gunboat RNC Baden-Baden
 S 216711 Gunboat RNC Heidelberg
 S 216712 Gunboat RNC Unna
@@ -1159,7 +1159,7 @@ S 216725 Craig Brock
 S 216800 Juni
 S 216801 Ozu
 S 216802 Blood Dragon Escort
-S 216803 Tekagiï¿½s Transport
+S 216803 Tekagi’s Transport
 
 S 216900 Ozu
 S 216901 Hakkera
@@ -1240,17 +1240,17 @@ S 217063 Cruiser RNC Cottbus
 S 217064 Cruiser RNC Krefeld
 S 217065 Cruiser RNC Burghausen
 S 217066 Cruiser RNC Dortmund
-S 217067 Cruiser RNC Mï¿½nchen
+S 217067 Cruiser RNC München
 S 217068 Cruiser RNC Essen
 S 217069 Cruiser RNC Frankfurt
-S 217070 Cruiser RNC Kï¿½ln
+S 217070 Cruiser RNC Köln
 S 217071 Cruiser RNC Bremen
 S 217072 Cruiser RNC Hamburg
 S 217073 Cruiser RNC Wiesbaden
 S 217074 Cruiser RNC Darmstadt
-S 217075 Cruiser RNC Nï¿½rnberg
+S 217075 Cruiser RNC Nürnberg
 S 217076 Cruiser RNC Ulm
-S 217077 Cruiser RNC Dï¿½sseldorf
+S 217077 Cruiser RNC Düsseldorf
 S 217078 Cruiser RNC Hunte
 S 217079 Cruiser RNC Homburg
 S 217080 Cruiser RNC Brandenburg
@@ -1258,7 +1258,7 @@ S 217081 Cruiser RNC Dresden
 S 217082 Cruiser RNC Jena
 S 217083 Cruiser RNC Freiburg
 S 217084 Cruiser RNC Konstanz
-S 217085 Cruiser RNC Lï¿½rrach
+S 217085 Cruiser RNC Lörrach
 S 217086 Cruiser RNC Mannheim
 
 S 217100 Lambda 1
@@ -1284,8 +1284,8 @@ S 217119 Battleship Texas
 S 217120 Battleship Arizona
 S 217121 Battleship Omaha
 S 217122 Gunboat RNC Ulm
-S 217123 Gunboat RNC Dï¿½sseldorf
-S 217124 Gunboat RNC Kï¿½ln
+S 217123 Gunboat RNC Düsseldorf
+S 217124 Gunboat RNC Köln
 S 217125 Cruiser LNS Monitor
 S 217126 Cruiser LNS Merrimack
 S 217127 Cruiser LNS Righteous
@@ -1295,7 +1295,7 @@ S 217129 Nomad Interceptor
 S 217200 Nomad Power Cell
 S 217201 Nomad Interceptor
 S 217202 Nomad Gunboat
-S 217203 Junï¿½ko Zane
+S 217203 Jun’ko Zane
 S 217204 King
 S 217205 Orillion
 S 217206 Von Claussen
@@ -1332,7 +1332,7 @@ S 217326 Nomad Weapons Platform
 S 217327 Nomad Generator
 S 217328 Nomad City
 
-S 219800 Junï¿½ko Zane
+S 219800 Jun’ko Zane
 S 219801 Juni
 S 219802 King
 S 219803 Walker
@@ -1402,7 +1402,7 @@ S 220021 Bounty Hunter
          Tracker Kyla Robertson
 
 S 220022 Bounty Hunter
-         Tracker Sï¿½amus Rail
+         Tracker Séamus Rail
 
 S 220023 Border World Exports
          Matthew Hurrell
@@ -1966,7 +1966,7 @@ S 220209 Ageira Technologies
          Dr. Belinda Carson
 
 S 220210 ALG Waste Disposal
-         Stefan Hï¿½tte
+         Stefan Hütte
 
 S 220211 Border World Exports
          Bryce Streymoore
@@ -1978,7 +1978,7 @@ S 220213 Kishiro Technologies
          Kimitoshi Kawamoto
 
 S 220214 Republican Shipping
-         Hans Grï¿½ber
+         Hans Grüber
 
 S 220215 Samura Heavy Industries
          Shinichiro Ogami
@@ -1999,7 +1999,7 @@ S 220220 Cryer Pharmaceuticals
          Benjamin Clark
 
 S 220221 Deep Space Engineering
-         Asst. Andy Oï¿½Brien
+         Asst. Andy O’Brien
 
 S 220222 Junkers
          Larry Gormley
@@ -2107,7 +2107,7 @@ S 220256 Liberty Police, Inc.
          Lt. Mike Weber
 
 S 220257 Republican Shipping
-         Christoph Hï¿½fler
+         Christoph Höfler
 
 S 220258 Universal Shipping
          Wesley Randall
@@ -2188,7 +2188,7 @@ S 220283 Kishiro Technologies
          Hideo Fujita
 
 S 220284 Republican Shipping
-         Rï¿½diger Hartmann
+         Rüdiger Hartmann
 
 S 220285 Samura Heavy Industries
          Hiroshi Hasegawa
@@ -3145,7 +3145,7 @@ S 220602 Blood Dragons
          Reiko Abe
 
 S 220603 Unioners
-         Ulli Prï¿½frock
+         Ulli Pröfrock
 
 S 220604 Unioners
          Michael Wagner
@@ -3366,14 +3366,14 @@ S 220675 Daumann Heavy Construction
 S 220676 Junkers
          George Smith
 
-S 220677 Krï¿½ger Minerals
-         Dr. Dietrich Kï¿½nolt
+S 220677 Krüger Minerals
+         Dr. Dietrich Künolt
 
 S 220678 Republican Shipping
          Sales Rep. Christoph Loeber
 
 S 220679 Rheinland Federal Police
-         Sgt. Krista Rï¿½ssner
+         Sgt. Krista Rössner
 
 S 220680 Rheinland Federal Police
          Captain Boris Schmiedel
@@ -3397,7 +3397,7 @@ S 220686 Republican Shipping
          Rep. Soren Becker
 
 S 220687 Republican Shipping
-         Sales Rep. Peter Dï¿½rr
+         Sales Rep. Peter Dürr
 
 S 220688 Rheinland Military
          Colonel Rheinhardt Fromm
@@ -3465,13 +3465,13 @@ S 220708 Gateway Shipping
 S 220709 Gateway Shipping
          Rick Bates
 
-S 220710 Krï¿½ger Minerals
+S 220710 Krüger Minerals
          Rep. Sebastian Topf
 
-S 220711 Krï¿½ger Minerals
-         Wolfgang Vorkï¿½ufer
+S 220711 Krüger Minerals
+         Wolfgang Vorkäufer
 
-S 220712 Krï¿½ger Minerals
+S 220712 Krüger Minerals
          Ulrich Bierlich
 
 S 220713 Republican Shipping
@@ -3487,7 +3487,7 @@ S 220716 Rheinland Federal Police
          Sgt. Inge Eberhard
 
 S 220717 Rheinland Federal Police
-         Captain Edgar Kï¿½stner
+         Captain Edgar Kästner
 
 S 220718 Rheinland Federal Police
          Sgt. Katja Lochner
@@ -3499,7 +3499,7 @@ S 220720 Red Hessians
          Gunter Lesens
 
 S 220721 Red Hessians
-         Hï¿½nsel Ranis
+         Hänsel Ranis
 
 S 220722 Junkers
          Jim Berry
@@ -3580,7 +3580,7 @@ S 220747 Rheinland Federal Police
          Captain Sonja Kroll
 
 S 220748 ALG Waste Disposal
-         Bastian Mï¿½ller
+         Bastian Möller
 
 S 220749 Republican Shipping
          Sales Rep. Bjorn Ritzer
@@ -3595,7 +3595,7 @@ S 220752 Rheinland Federal Police
          Sgt. Emil Von Byla
 
 S 220753 Rheinland Federal Police
-         Sgt. Jï¿½rgen Wegener
+         Sgt. Jürgen Wegener
 
 S 220754 Republican Shipping
          Lothar Zange
@@ -3660,7 +3660,7 @@ S 220773 Synth Foods, Inc.
 S 220774 Daumann Heavy Construction
          Volker Von Roda
 
-S 220775 Krï¿½ger Minerals
+S 220775 Krüger Minerals
          Albrecht Jonach
 
 S 220776 Orbital Spa and Cruise Lines
@@ -3699,8 +3699,8 @@ S 220786 Daumann Heavy Construction
 S 220787 Gateway Shipping
          Marshall Griffin
 
-S 220788 Krï¿½ger Minerals
-         Rï¿½diger Delarue
+S 220788 Krüger Minerals
+         Rüdiger Delarue
 
 S 220789 Republican Shipping
          Sales Rep. Volkmar Filss
@@ -3727,7 +3727,7 @@ S 220796 Rheinland Federal Police
          Captain Corinna Lody
 
 S 220797 Republican Shipping
-         Benedikt Kï¿½hlewein
+         Benedikt Kühlewein
 
 S 220798 Republican Shipping
          Leopold Stiel
@@ -3736,7 +3736,7 @@ S 220799 Rheinland Federal Police
          Captain Josef Specht
 
 S 220800 Rheinland Federal Police
-         Captain Ammelie Von Gï¿½tz
+         Captain Ammelie Von Götz
 
 S 220801 Rheinland Federal Police
          Sgt. Sylvie Leitz
@@ -3760,7 +3760,7 @@ S 220807 Daumann Heavy Construction
          Sales Rep. Kurt Steger
 
 S 220808 Daumann Heavy Construction
-         Lorenz Schï¿½ner
+         Lorenz Schöner
 
 S 220809 Daumann Heavy Construction
          Rep. Ruben Von Hof
@@ -3792,17 +3792,17 @@ S 220817 Republican Shipping
 S 220818 Samura Heavy Industries
          Sanzo Kuramoto
 
-S 220819 Krï¿½ger Minerals
+S 220819 Krüger Minerals
          Rep. Eberhard Hauser
 
-S 220820 Krï¿½ger Minerals
-         Fabian Kï¿½ne
+S 220820 Krüger Minerals
+         Fabian Küne
 
-S 220821 Krï¿½ger Minerals
+S 220821 Krüger Minerals
          Hannes Petesilge
 
 S 220822 Republican Shipping
-         Rep. Jï¿½rg Schliewen
+         Rep. Jörg Schliewen
 
 S 220823 Republican Shipping
          Sales Rep. Leonhard Schober
@@ -3823,7 +3823,7 @@ S 220828 Bundschuh
          Timo Herr
 
 S 220829 Bundschuh
-         Benno Stï¿½hr
+         Benno Stöhr
 
 S 220830 Bounty Hunter
          Hunter Jill Dunn
@@ -3835,7 +3835,7 @@ S 220832 Daumann Heavy Construction
          Jan Wegener
 
 S 220833 Daumann Heavy Construction
-         Lars Bï¿½ttiger
+         Lars Böttiger
 
 S 220834 Daumann Heavy Construction
          Hugo Leitz
@@ -3846,17 +3846,17 @@ S 220835 Bounty Hunter
 S 220836 Bounty Hunter
          Tracker Wayne Kramer
 
-S 220837 Krï¿½ger Minerals
+S 220837 Krüger Minerals
          Konrad Ratzenberger
 
-S 220838 Krï¿½ger Minerals
+S 220838 Krüger Minerals
          Rep. Maik Soller
 
-S 220839 Krï¿½ger Minerals
+S 220839 Krüger Minerals
          Morris Burghardt
 
 S 220840 Daumann Heavy Construction
-         Thile Cï¿½mmer
+         Thile Cämmer
 
 S 220841 Daumann Heavy Construction
          Rep. Eckert Kleckl
@@ -3990,13 +3990,13 @@ S 220883 Daumann Heavy Construction
 S 220884 Daumann Heavy Construction
          Hartmut Delarue
 
-S 220885 Krï¿½ger Minerals
+S 220885 Krüger Minerals
          Rep. Josef Becker
 
-S 220886 Krï¿½ger Minerals
+S 220886 Krüger Minerals
          Manfred Eckold
 
-S 220887 Krï¿½ger Minerals
+S 220887 Krüger Minerals
          Sales Rep. Klaus Forberg
 
 S 220888 Bounty Hunter
@@ -4006,7 +4006,7 @@ S 220889 Bounty Hunter
          Hunter Winston Elliot
 
 S 220890 Daumann Heavy Construction
-         Jï¿½rg Freytag
+         Jörg Freytag
 
 S 220891 Daumann Heavy Construction
          Rep. Volker Aubry
@@ -4018,7 +4018,7 @@ S 220893 Red Hessians
          Xavier Baumhauer
 
 S 220894 Red Hessians
-         Rï¿½diger Soller
+         Rüdiger Soller
 
 S 220895 Red Hessians
          Ralf Neumann
@@ -4048,7 +4048,7 @@ S 220903 ALG Waste Disposal
          Rep. Oliver Vogler
 
 S 220904 ALG Waste Disposal
-         Gï¿½nther Brandenburg
+         Günther Brandenburg
 
 S 220905 Junkers
          Sean Cooper
@@ -5040,10 +5040,10 @@ S 227254 Norvell
 S 227255 Noyes
 S 227256 Nugent
 S 227257 Nunn
-S 227258 Oï¿½Brien
-S 227259 Oï¿½Connell
-S 227260 Oï¿½Neill
-S 227261 Oï¿½Steen
+S 227258 O’Brien
+S 227259 O’Connell
+S 227260 O’Neill
+S 227261 O’Steen
 S 227262 Ober
 S 227263 Odegard
 S 227264 Oliver
@@ -5641,7 +5641,7 @@ S 228082 Hans-Georg
 S 228083 Hans-Joachim
 S 228084 Hans-Peter
 S 228085 Hans
-S 228086 Hï¿½nsel
+S 228086 Hänsel
 S 228087 Harald
 S 228088 Harri
 S 228089 Hartmut
@@ -5668,11 +5668,11 @@ S 228109 Joachim
 S 228110 Jochen
 S 228111 Johann
 S 228112 Jonas
-S 228113 Jï¿½rg
+S 228113 Jörg
 S 228114 Josef
 S 228115 Julian
 S 228116 Julius
-S 228117 Jï¿½rgen
+S 228117 Jürgen
 S 228118 Justus
 S 228119 Kai
 S 228120 Karl
@@ -5731,7 +5731,7 @@ S 228172 Rocky
 S 228173 Roland
 S 228174 Rolf
 S 228175 Ruben
-S 228176 Rï¿½diger
+S 228176 Rüdiger
 S 228177 Rudolf
 S 228178 Rupert
 S 228179 Sascha
@@ -5968,7 +5968,7 @@ S 228409 Abt
 S 228410 Agricola
 S 228411 Amling
 S 228412 Anders
-S 228413 Andreï¿½
+S 228413 Andreß
 S 228414 Appell
 S 228415 Armster
 S 228416 Arnoldt
@@ -5994,9 +5994,9 @@ S 228435 Bottner
 S 228436 Brandenburg
 S 228437 Brandstein
 S 228438 Broemel
-S 228439 Brï¿½ckner
+S 228439 Brückner
 S 228440 Brunnhoff
-S 228441 Bï¿½hlers
+S 228441 Bühlers
 S 228442 Burghardt
 S 228443 Cammer
 S 228444 Chemlin
@@ -6022,7 +6022,7 @@ S 228463 Eberhard
 S 228464 Eckold
 S 228465 Eckoldt
 S 228466 Eckolt
-S 228467 Felgentrï¿½ger
+S 228467 Felgenträger
 S 228468 Filss
 S 228469 Forberg
 S 228470 Francke
@@ -6033,7 +6033,7 @@ S 228474 Fritzsche
 S 228475 Frogatt
 S 228476 Fromm
 S 228477 Fudickar
-S 228478 Fï¿½nfstï¿½ck
+S 228478 Fünfstück
 S 228479 Futterhacker
 S 228480 Geist
 S 228481 Giering
@@ -6053,7 +6053,7 @@ S 228494 Henning
 S 228495 Herr
 S 228496 Herren
 S 228497 Hertel
-S 228498 Heï¿½
+S 228498 Heß
 S 228499 Hesse
 S 228500 Heydenreich
 S 228501 Higham
@@ -6061,13 +6061,13 @@ S 228502 Horn
 S 228503 Hue De Grais
 S 228504 Hue De La Barlottiere
 S 228505 Huge
-S 228506 Hï¿½lsemann
+S 228506 Hülsemann
 S 228507 Huschke
 S 228508 Jahn
 S 228509 Janj
 S 228510 Jonach
 S 228511 Kastner
-S 228512 Kï¿½stner
+S 228512 Kästner
 S 228513 Kauffholt
 S 228514 Kirmess
 S 228515 Klauer
@@ -6079,8 +6079,8 @@ S 228520 Koppe
 S 228521 Krause
 S 228522 Kresser
 S 228523 Kroll
-S 228524 Kï¿½chenthal
-S 228525 Kï¿½hlewein
+S 228524 Küchenthal
+S 228525 Kühlewein
 S 228526 Kuhn
 S 228527 Kuhne
 S 228528 Kunckel
@@ -6107,8 +6107,8 @@ S 228548 Meister
 S 228549 Merckel
 S 228550 Meuselbach
 S 228551 Modesta
-S 228552 Mï¿½ller
-S 228553 Mï¿½ller
+S 228552 Möller
+S 228553 Müller
 S 228554 Neuhaus
 S 228555 Noth
 S 228556 Oemler
@@ -6128,7 +6128,7 @@ S 228569 Ritzer
 S 228570 Von Diersburg
 S 228571 Roeser
 S 228572 Rosenstengel
-S 228573 Rï¿½ssler
+S 228573 Rössler
 S 228574 Rossner
 S 228575 Rothstein
 S 228576 Rottenberger
@@ -6144,9 +6144,9 @@ S 228585 Schneider
 S 228586 Schnieke
 S 228587 Schober
 S 228588 Schoner
-S 228589 Schrï¿½der
+S 228589 Schröder
 S 228590 Schroeder
-S 228591 Schrï¿½ner
+S 228591 Schröner
 S 228592 Schultes
 S 228593 Schultze
 S 228594 Schulze
@@ -6159,14 +6159,14 @@ S 228600 Specht
 S 228601 Sponla
 S 228602 Stahr
 S 228603 Steger
-S 228604 Steinbrï¿½ck
+S 228604 Steinbrück
 S 228605 Sterl
 S 228606 Stiel
 S 228607 Stirn
 S 228608 Stohr
 S 228609 Streithorst
 S 228610 Stschukin
-S 228611 Stï¿½rcke
+S 228611 Stürcke
 S 228612 Sultzner
 S 228613 Topf
 S 228614 Traudermann
@@ -6180,7 +6180,7 @@ S 228621 Volkenstein
 S 228622 Von Berlepsch
 S 228623 Von Biela
 S 228624 Von Byla
-S 228625 Von Gï¿½tz
+S 228625 Von Götz
 S 228626 Von Hanstein
 S 228627 Von Haynau
 S 228628 Von Hilgers
@@ -6198,7 +6198,7 @@ S 228639 Von Thielau
 S 228640 Von Tieschowitz
 S 228641 Von Wilke
 S 228642 Von Wurmt
-S 228643 Vorkï¿½ufer
+S 228643 Vorkäufer
 S 228644 Vorkeuffer
 S 228645 Wegener
 S 228646 Wehrfritz
@@ -8058,7 +8058,7 @@ S 244916 Rheinland Military
 
 S 244917 Daumann Heavy Construction
          The Ring Bartender
-         Jï¿½rgen Roeser
+         Jürgen Roeser
 
 S 244918 Daumann Heavy Construction
          The Ring Commodity Trader
@@ -8070,19 +8070,19 @@ S 244919 Daumann Heavy Construction
 
 S 244920 Interspace Commerce
          Bonn Bartender
-         Jochen Spï¿½nla
+         Jochen Spönla
 
 S 244921 Interspace Commerce
          Bonn Commodity Trader
-         Gerd Zï¿½llner
+         Gerd Zöllner
 
 S 244922 Interspace Commerce
          Bonn Equipment Dealer
-         Morris Sï¿½nger
+         Morris Sänger
 
 S 244923 ALG Waste Disposal
          Dortmund Bartender
-         Jï¿½rg Meister
+         Jörg Meister
 
 S 244924 ALG Waste Disposal
          Dortmund Commodity Trader
@@ -8092,17 +8092,17 @@ S 244925 ALG Waste Disposal
          Dortmund Equipment Dealer
          Gunnar Noth
 
-S 244926 Krï¿½ger Minerals
+S 244926 Krüger Minerals
          Essen Bartender
          Ulrich Prange
 
-S 244927 Krï¿½ger Minerals
+S 244927 Krüger Minerals
          Essen Commodity Trader
          Heinz Weise
 
-S 244928 Krï¿½ger Minerals
+S 244928 Krüger Minerals
          Essen Equipment Dealer
-         Fritz Steinbrï¿½ck
+         Fritz Steinbrück
 
 S 244929 Rheinland Federal Police
          Brandenburg Bartender
@@ -8126,11 +8126,11 @@ S 244933 Junkers
 
 S 244934 Junkers
          Kreuzberg Equipment Dealer
-         Uwe Klï¿½pffel
+         Uwe Klöpffel
 
 S 244935 Rheinland Population
          Hamburg Bartender
-         Rï¿½diger Hauser
+         Rüdiger Hauser
 
 S 244936 Rheinland Population
          Hamburg Commodity Trader
@@ -8142,7 +8142,7 @@ S 244937 Rheinland Population
 
 S 244938 Rheinland Population
          Hamburg Ship Dealer
-         Gerald Kï¿½chenthal
+         Gerald Küchenthal
 
 S 244939 Rheinland Military
          Westfalen Bartender
@@ -8150,7 +8150,7 @@ S 244939 Rheinland Military
 
 S 244940 Rheinland Military
          Westfalen Commodity Trader
-         Jan Stï¿½hr
+         Jan Stöhr
 
 S 244941 Rheinland Military
          Westfalen Equipment Dealer
@@ -8170,7 +8170,7 @@ S 244944 Rheinland Federal Police
 
 S 244945 Rheinland Federal Police
          Vierlande Equipment Dealer
-         Hï¿½nsel Oemler
+         Hänsel Oemler
 
 S 244946 Republican Shipping
          Alster Bartender
@@ -8182,7 +8182,7 @@ S 244947 Republican Shipping
 
 S 244948 Republican Shipping
          Alster Equipment Dealer
-         Wenzel Dï¿½rr
+         Wenzel Dürr
 
 S 244949 Republican Shipping
          Altona Bartender
@@ -8197,20 +8197,20 @@ S 244951 Republican Shipping
          Joachim Heydenrich
 
 S 244952 Rheinland Federal Police
-         Lï¿½beck Bartender
+         Lübeck Bartender
          RBT-37
 
 S 244953 Rheinland Federal Police
-         Lï¿½beck Commodity Trader
+         Lübeck Commodity Trader
          RBT-56
 
 S 244954 Rheinland Federal Police
-         Lï¿½beck Equipment Dealer
+         Lübeck Equipment Dealer
          RBT-90
 
 S 244955 Rheinland Population
          Stuttgart Bartender
-         Xavier Dï¿½bel
+         Xavier Döbel
 
 S 244956 Rheinland Population
          Stuttgart Commodity Trader
@@ -8298,7 +8298,7 @@ S 244976 Daumann Heavy Construction
 
 S 244977 Daumann Heavy Construction
          Holstein Equipment Dealer
-         Olaf Von Gï¿½tz
+         Olaf Von Götz
 
 S 244978 Daumann Heavy Construction
          Holstein Ship Dealer
@@ -8306,7 +8306,7 @@ S 244978 Daumann Heavy Construction
 
 S 244979 Republican Shipping
          Mainz Bartender
-         Gï¿½nther Wiesen
+         Günther Wiesen
 
 S 244980 Republican Shipping
          Mainz Commodity Trader
@@ -8316,15 +8316,15 @@ S 244981 Republican Shipping
          Mainz Equipment Dealer
          Sebastian Brunnhoff
 
-S 244982 Krï¿½ger Minerals
+S 244982 Krüger Minerals
          Mannheim Bartender
          Julius Arnoldt
 
-S 244983 Krï¿½ger Minerals
+S 244983 Krüger Minerals
          Mannheim Commodity Trader
-         Reinmar Felgentrï¿½ger
+         Reinmar Felgenträger
 
-S 244984 Krï¿½ger Minerals
+S 244984 Krüger Minerals
          Mannheim Equipment Dealer
          Cornelius Henckler
 
@@ -8364,15 +8364,15 @@ S 244993 Daumann Heavy Construction
          Leipzig Equipment Dealer
          Bjorn Hauser
 
-S 244994 Krï¿½ger Minerals
+S 244994 Krüger Minerals
          Bautzen Bartender
          Stefan Giering
 
-S 244995 Krï¿½ger Minerals
+S 244995 Krüger Minerals
          Bautzen Commodity Trader
          Emil Bierlich
 
-S 244996 Krï¿½ger Minerals
+S 244996 Krüger Minerals
          Bautzen Equipment Dealer
          Gustav Lehmicke
 
@@ -8402,7 +8402,7 @@ S 245002 Red Hessians
 
 S 245003 Unioners
          Pacifica Bartender
-         Werner Kï¿½nold
+         Werner Künold
 
 S 245004 Unioners
          Pacifica Commodity Trader
@@ -8410,7 +8410,7 @@ S 245004 Unioners
 
 S 245005 Unioners
          Pacifica Equipment Dealer
-         Hermann Dï¿½rnefeld
+         Hermann Dörnefeld
 
 S 245006 Zoners
          Freeport 2 Bartender
@@ -8473,19 +8473,19 @@ S 245020 Lane Hackers
          Patrick Morris
 
 S 245021 Orbital Spa and Cruise Lines
-         Curaï¿½ao Bartender
+         Curaçao Bartender
          David Johnson
 
 S 245022 Orbital Spa and Cruise Lines
-         Curaï¿½ao Ship Dealer
+         Curaçao Ship Dealer
          Christopher Porter
 
 S 245023 Orbital Spa and Cruise Lines
-         Curaï¿½ao Commodity Trader
+         Curaçao Commodity Trader
          Benjamin Roland
 
 S 245024 Orbital Spa and Cruise Lines
-         Curaï¿½ao Equipment Dealer
+         Curaçao Equipment Dealer
          Clay Maddox
 
 S 245025 Liberty Rogues
@@ -8561,15 +8561,15 @@ S 245045 Zoners
          Todd Shaw
 
 S 245046 Daumann Heavy Construction
-         Rï¿½gen Bartender
+         Rügen Bartender
          Karl Hoffman
 
 S 245047 Daumann Heavy Construction
-         Rï¿½gen Commodity Trader
+         Rügen Commodity Trader
          Rainer Henning
 
 S 245048 Daumann Heavy Construction
-         Rï¿½gen Equipment Dealer
+         Rügen Equipment Dealer
          Morris Becker
 
 S 245049 Bretonia Mining and Metal
@@ -8610,7 +8610,7 @@ S 245060 Red Hessians
 
 S 245061 Red Hessians
          Ronneburg Equipment Dealer
-         Berndt Mï¿½ller
+         Berndt Möller
 
 S 245062 Independent Miners Guild
          Freistadt Bartender
@@ -8636,15 +8636,15 @@ S 245067 Daumann Heavy Construction
          Briesen Equipment Dealer
          Horst Klein
 
-S 245068 Krï¿½ger Minerals
+S 245068 Krüger Minerals
          Elbich Bartender
          Ulrich Ratzenberger
 
-S 245069 Krï¿½ger Minerals
+S 245069 Krüger Minerals
          Elbich Commodity Trader
          Norbert Modesta
 
-S 245070 Krï¿½ger Minerals
+S 245070 Krüger Minerals
          Elbich Equipment Dealer
          Lorenz Volkenstein
 
@@ -8662,11 +8662,11 @@ S 245073 Daumann Heavy Construction
 
 S 245074 Red Hessians
          Freital Bartender
-         Hugo Bï¿½hlers
+         Hugo Bühlers
 
 S 245075 Red Hessians
          Freital Commodity Trader
-         Franz Cï¿½mmer
+         Franz Cämmer
 
 S 245076 Red Hessians
          Freital Equipment Dealer
@@ -8690,7 +8690,7 @@ S 245080 ALG Waste Disposal
 
 S 245081 ALG Waste Disposal
          Helgoland Commodity Trader
-         Udo Kï¿½nolt
+         Udo Künolt
 
 S 245082 ALG Waste Disposal
          Helgoland Equipment Dealer
@@ -9076,279 +9076,279 @@ S 245183 Bretonia Police Authority
          Baxter Equipment Dealer
          RBT-179
 
-S 251609 Iï¿½ll upload the location of the New London Jump Hole into your Nav Map
-S 251610 Iï¿½ll upload the location of the Manchester Jump Hole into your Nav Map
-S 251611 Iï¿½ll upload the location of the Cambridge Jump Hole into your Nav Map
-S 251612 Iï¿½ll upload the location of the Leeds Jump Hole into your Nav Map
-S 251613 Iï¿½ll upload the location of the Dublin Jump Hole into your Nav Map
-S 251614 Iï¿½ll upload the location of the Edinburgh Jump Hole into your Nav Map
-S 251615 Iï¿½ll upload the location of the Omega-3 Jump Hole into your Nav Map
-S 251616 Iï¿½ll upload the location of the Omega-5 Jump Hole into your Nav Map
-S 251617 Iï¿½ll upload the location of the Omega-7 Jump Hole into your Nav Map
-S 251618 Iï¿½ll upload the location of the Omega-11 Jump Hole into your Nav Map
-S 251619 Iï¿½ll upload the location of the Sigma-13 Jump Hole into your Nav Map
-S 251620 Iï¿½ll upload the location of the Sigma-17 Jump Hole into your Nav Map
-S 251621 Iï¿½ll upload the location of the Sigma-19 Jump Hole into your Nav Map
-S 251622 Iï¿½ll upload the location of the Tau-23 Jump Hole into your Nav Map
-S 251623 Iï¿½ll upload the location of the Tau-29 Jump Hole into your Nav Map
-S 251624 Iï¿½ll upload the location of the Tau-31 Jump Hole into your Nav Map
-S 251625 Iï¿½ll upload the location of the Tau-37 Jump Hole into your Nav Map
-S 251626 Iï¿½ll upload the location of the Omicron Beta Jump Hole into your Nav Map
-S 251627 Iï¿½ll upload the location of the Omega-41 Jump Hole into your Nav Map
-S 251628 Iï¿½ll upload the location of the Omicron Theta Jump Hole into your Nav Map
-S 251629 Iï¿½ll upload the location of the Omicron Alpha Jump Hole into your Nav Map
-S 251630 Iï¿½ll upload the location of the Omicron Gamma Jump Hole into your Nav Map
-S 251631 Iï¿½ll upload the location of the Bering Jump Hole into your Nav Map
-S 251632 Iï¿½ll upload the location of the Hudson Jump Hole into your Nav Map
-S 251633 Iï¿½ll upload the location of the Magellan Jump Hole into your Nav Map
-S 251634 Iï¿½ll upload the location of the Cortez Jump Hole into your Nav Map
-S 251635 Iï¿½ll upload the location of the Kepler Jump Hole into your Nav Map
-S 251636 Iï¿½ll upload the location of the Galileo Jump Hole into your Nav Map
-S 251637 Iï¿½ll upload the location of the New Tokyo Jump Hole into your Nav Map
-S 251638 Iï¿½ll upload the location of the Shikoku Jump Hole into your Nav Map
-S 251639 Iï¿½ll upload the location of the Kyushu Jump Hole into your Nav Map
-S 251640 Iï¿½ll upload the location of the Honshu Jump Hole into your Nav Map
-S 251641 Iï¿½ll upload the location of the New York Jump Hole into your Nav Map
-S 251642 Iï¿½ll upload the location of the California Jump Hole into your Nav Map
-S 251643 Iï¿½ll upload the location of the Colorado Jump Hole into your Nav Map
-S 251644 Iï¿½ll upload the location of the Texas Jump Hole into your Nav Map
-S 251645 Iï¿½ll upload the location of the New Berlin Jump Hole into your Nav Map
-S 251646 Iï¿½ll upload the location of the Hamburg Jump Hole into your Nav Map
-S 251647 Iï¿½ll upload the location of the Stuttgart Jump Hole into your Nav Map
-S 251648 Iï¿½ll upload the location of the Frankfurt Jump Hole into your Nav Map
-S 251649 Iï¿½ll upload the location of the Dresden Jump Hole into your Nav Map
-S 251650 Iï¿½ll upload all of the info on Planet New London into your Neural Net
-S 251651 Iï¿½ll upload all of the info on the Southampton Shipyard into your Neural Net
-S 251652 Iï¿½ll upload all of the info on the battleship Suffolk into your Neural Net
-S 251653 Iï¿½ll upload all of the info on the Waterloo Station into your Neural Net
-S 251654 Iï¿½ll upload all of the info on the Canterbury Station into your Neural Net
-S 251655 Iï¿½ll upload all of the info on the Thames Outpost into your Neural Net
-S 251656 Iï¿½ll upload all of the info on the Kensington Shipping Platform into your Neural Net
-S 251657 Iï¿½ll upload all of the info on the Trafalgar Base into your Neural Net
-S 251658 Iï¿½ll upload all of the info on the BPA Newgate into your Neural Net
-S 251659 Iï¿½ll upload all of the info on the Birmingham Station into your Neural Net
-S 251660 Iï¿½ll upload all of the info on the Sheffield Station into your Neural Net
-S 251661 Iï¿½ll upload all of the info on the Liverpool Border Station into your Neural Net
-S 251662 Iï¿½ll upload all of the info on the Kingston Border Station into your Neural Net
-S 251663 Iï¿½ll upload all of the info on Planet Cambridge into your Neural Net
-S 251664 Iï¿½ll upload all of the info on the Cambridge Research Station into your Neural Net
-S 251665 Iï¿½ll upload all of the info on the battleship Norfolk into your Neural Net
-S 251666 Iï¿½ll upload all of the info on the Cardiff Mining Facility into your Neural Net
-S 251667 Iï¿½ll upload all of the info on Planet Leeds into your Neural Net
-S 251668 Iï¿½ll upload all of the info on the Stokes Mining Station into your Neural Net
-S 251669 Iï¿½ll upload all of the info on the battleship York into your Neural Net
-S 251670 Iï¿½ll upload all of the info on the Glasgow Outpost into your Neural Net
-S 251671 Iï¿½ll upload all of the info on LD-14 into your Neural Net
-S 251672 Iï¿½ll upload all of the info on the Durham Border Station into your Neural Net
-S 251673 Iï¿½ll upload all of the info on the battleship Hood into your Neural Net
-S 251674 Iï¿½ll upload all of the info on the Mining Station Glorious into your Neural Net
-S 251675 Iï¿½ll upload all of the info on the Graves Station into your Neural Net
-S 251676 Iï¿½ll upload all of the info on the battleship Essex into your Neural Net
-S 251677 Iï¿½ll upload all of the info on the Arranmore Base into your Neural Net
-S 251678 Iï¿½ll upload all of the info on the luxury liner Shetland into your Neural Net
-S 251679 Iï¿½ll upload all of the info on the Aberdeen Border Station into your Neural Net
-S 251680 Iï¿½ll upload all of the info on the Gaian Islay Base into your Neural Net
-S 251681 Iï¿½ll upload all of the info on the Perth Station into your Neural Net
-S 251682 Iï¿½ll upload all of the info on Freeport 1 into your Neural Net
-S 251683 Iï¿½ll upload all of the info on the Rï¿½gen Station into your Neural Net
-S 251684 Iï¿½ll upload all of the info on the Douglas Station into your Neural Net
-S 251685 Iï¿½ll upload all of the info on the Corsair Cadiz Base into your Neural Net
-S 251686 Iï¿½ll upload all of the info on the Hessian Ronneburg Base into your Neural Net
-S 251687 Iï¿½ll upload all of the info on the Freistadt Base into your Neural Net
-S 251688 Iï¿½ll upload all of the info on the Briesen Mining Facility into your Neural Net
-S 251689 Iï¿½ll upload all of the info on the Elbich Mining Facility into your Neural Net
-S 251690 Iï¿½ll upload all of the info on the Solarius Station into your Neural Net
-S 251691 Iï¿½ll upload all of the info on the Hessian Freital Base into your Neural Net
-S 251692 Iï¿½ll upload all of the info on the gas miner Naha into your Neural Net
-S 251693 Iï¿½ll upload all of the info on the Helgoland Station into your Neural Net
-S 251694 Iï¿½ll upload all of the info on Planet Kurile into your Neural Net
-S 251695 Iï¿½ll upload all of the info on the Atka Research Center into your Neural Net
-S 251696 Iï¿½ll upload all of the info on the luxury liner Hawaii into your Neural Net
-S 251697 Iï¿½ll upload all of the info on the gas miner Ogashawa into your Neural Net
-S 251698 Iï¿½ll upload all of the info on the Outcast Cali Base into your Neural Net
-S 251699 Iï¿½ll upload all of the info on the Tau-31 Gate construction site into your Neural Net
-S 251700 Iï¿½ll upload all of the info on the Java Station into your Neural Net
-S 251701 Iï¿½ll upload all of the info on the Nago Station into your Neural Net
-S 251702 Iï¿½ll upload all of the info on the Shinkaku Station into your Neural Net
-S 251703 Iï¿½ll upload all of the info on Freeport 6 into your Neural Net
-S 251704 Iï¿½ll upload all of the info on Planet Harris into your Neural Net
-S 251705 Iï¿½ll upload all of the info on the Holman Outpost into your Neural Net
-S 251706 Iï¿½ll upload all of the info on Freeport 10 into your Neural Net
-S 251707 Iï¿½ll upload all of the info on the Falkland Base into your Neural Net
-S 251708 Iï¿½ll upload all of the info on the Outcast Ruiz Base into your Neural Net
-S 251709 Iï¿½ll upload all of the info on the Corsair Leon Base into your Neural Net
-S 251710 Iï¿½ll upload all of the info on Freeport 5 into your Neural Net
-S 251711 Iï¿½ll upload all of the info on Freeport 9 into your Neural Net
-S 251712 Iï¿½ll upload all of the info on Planet Malta into your Neural Net
-S 251713 Iï¿½ll upload all of the info on Planet Crete into your Neural Net
-S 251714 Iï¿½ll upload all of the info on the Tripoli Shipyard into your Neural Net
-S 251715 Iï¿½ll upload all of the info on the Unioner Pacifica Base into your Neural Net
-S 251716 Iï¿½ll upload all of the info on Freeport 2 into your Neural Net
-S 251717 Iï¿½ll upload all of the info on the Xeno Barrow Base into your Neural Net
-S 251718 Iï¿½ll upload all of the info on the Rogue Dawson Base into your Neural Net
-S 251719 Iï¿½ll upload all of the info on Freeport 4 into your Neural Net
-S 251720 Iï¿½ll upload all of the info on the Lane Hacker Mactan Base into your Neural Net
-S 251721 Iï¿½ll upload all of the info on Planet Curaï¿½ao into your Neural Net
-S 251722 Iï¿½ll upload all of the info on the Rogue Montezuma Base into your Neural Net
-S 251723 Iï¿½ll upload all of the info on the Ames Research Station into your Neural Net
-S 251724 Iï¿½ll upload all of the info on the Xeno Nome Base into your Neural Net
-S 251725 Iï¿½ll upload all of the info on the Lane Hacker Leiden Base into your Neural Net
-S 251726 Iï¿½ll upload all of the info on the Rogue Padua Base into your Neural Net
-S 251727 Iï¿½ll upload all of the info on Planet New Tokyo into your Neural Net
-S 251728 Iï¿½ll upload all of the info on the Narita Outpost into your Neural Net
-S 251729 Iï¿½ll upload all of the info on the Yokohama Shipyard into your Neural Net
-S 251730 Iï¿½ll upload all of the info on the Roppongi Station into your Neural Net
-S 251731 Iï¿½ll upload all of the info on the Shinagawa Station into your Neural Net
-S 251732 Iï¿½ll upload all of the info on the Shinjuku Station into your Neural Net
-S 251733 Iï¿½ll upload all of the info on the Kabukicho Depot into your Neural Net
-S 251734 Iï¿½ll upload all of the info on the Fuchu Prison into your Neural Net
-S 251735 Iï¿½ll upload all of the info on the battleship Myoko into your Neural Net
-S 251736 Iï¿½ll upload all of the info on the Deshima Station into your Neural Net
-S 251737 Iï¿½ll upload all of the info on Planet Junyo into your Neural Net
-S 251738 Iï¿½ll upload all of the info on the Ohashi Border Station into your Neural Net
-S 251739 Iï¿½ll upload all of the info on Planet Kyushu into your Neural Net
-S 251740 Iï¿½ll upload all of the info on the Tsushima Depot into your Neural Net
-S 251741 Iï¿½ll upload all of the info on the battleship Nagumo into your Neural Net
-S 251742 Iï¿½ll upload all of the info on the Nansei Research Complex into your Neural Net
-S 251743 Iï¿½ll upload all of the info on the Kagoshima Depot into your Neural Net
-S 251744 Iï¿½ll upload all of the info on Planet Honshu into your Neural Net
-S 251745 Iï¿½ll upload all of the info on the Osaka Storage Facility into your Neural Net
-S 251746 Iï¿½ll upload all of the info on the Yukawa Shipyard into your Neural Net
-S 251747 Iï¿½ll upload all of the info on the Kansai Research Station into your Neural Net
-S 251748 Iï¿½ll upload all of the info on the Aomori Station into your Neural Net
-S 251749 Iï¿½ll upload all of the info on the Akita Border Station into your Neural Net
-S 251750 Iï¿½ll upload all of the info on the battleship Matsumoto into your Neural Net
-S 251751 Iï¿½ll upload all of the info on the GC Ainu Depot into your Neural Net
-S 251752 Iï¿½ll upload all of the info on the Chugoku Gate construction site into your Neural Net
-S 251753 Iï¿½ll upload all of the info on the Sapporo Station into your Neural Net
-S 251754 Iï¿½ll upload all of the info on Planet Pittsburgh into your Neural Net
-S 251755 Iï¿½ll upload all of the info on the battleship Missouri into your Neural Net
-S 251756 Iï¿½ll upload all of the info on the Trenton Outpost into your Neural Net
-S 251757 Iï¿½ll upload all of the info on the Norfolk Shipyard into your Neural Net
-S 251758 Iï¿½ll upload all of the info on the Newark Station into your Neural Net
-S 251759 Iï¿½ll upload all of the info on the West Point Military Academy into your Neural Net
-S 251760 Iï¿½ll upload all of the info on Detroit Munitions into your Neural Net
-S 251761 Iï¿½ll upload all of the info on Ft. Bush into your Neural Net
-S 251762 Iï¿½ll upload all of the info on the Rogue Buffalo Base into your Neural Net
-S 251763 Iï¿½ll upload all of the info on the Junker Rochester Base into your Neural Net
-S 251764 Iï¿½ll upload all of the info on the Baltimore Shipyard into your Neural Net
-S 251765 Iï¿½ll upload all of the info on Planet Los Angeles into your Neural Net
-S 251766 Iï¿½ll upload all of the info on Planet California Minor into your Neural Net
-S 251767 Iï¿½ll upload all of the info on the battleship Yukon into your Neural Net
-S 251768 Iï¿½ll upload all of the info on the Willard Research Station into your Neural Net
+S 251609 I’ll upload the location of the New London Jump Hole into your Nav Map
+S 251610 I’ll upload the location of the Manchester Jump Hole into your Nav Map
+S 251611 I’ll upload the location of the Cambridge Jump Hole into your Nav Map
+S 251612 I’ll upload the location of the Leeds Jump Hole into your Nav Map
+S 251613 I’ll upload the location of the Dublin Jump Hole into your Nav Map
+S 251614 I’ll upload the location of the Edinburgh Jump Hole into your Nav Map
+S 251615 I’ll upload the location of the Omega-3 Jump Hole into your Nav Map
+S 251616 I’ll upload the location of the Omega-5 Jump Hole into your Nav Map
+S 251617 I’ll upload the location of the Omega-7 Jump Hole into your Nav Map
+S 251618 I’ll upload the location of the Omega-11 Jump Hole into your Nav Map
+S 251619 I’ll upload the location of the Sigma-13 Jump Hole into your Nav Map
+S 251620 I’ll upload the location of the Sigma-17 Jump Hole into your Nav Map
+S 251621 I’ll upload the location of the Sigma-19 Jump Hole into your Nav Map
+S 251622 I’ll upload the location of the Tau-23 Jump Hole into your Nav Map
+S 251623 I’ll upload the location of the Tau-29 Jump Hole into your Nav Map
+S 251624 I’ll upload the location of the Tau-31 Jump Hole into your Nav Map
+S 251625 I’ll upload the location of the Tau-37 Jump Hole into your Nav Map
+S 251626 I’ll upload the location of the Omicron Beta Jump Hole into your Nav Map
+S 251627 I’ll upload the location of the Omega-41 Jump Hole into your Nav Map
+S 251628 I’ll upload the location of the Omicron Theta Jump Hole into your Nav Map
+S 251629 I’ll upload the location of the Omicron Alpha Jump Hole into your Nav Map
+S 251630 I’ll upload the location of the Omicron Gamma Jump Hole into your Nav Map
+S 251631 I’ll upload the location of the Bering Jump Hole into your Nav Map
+S 251632 I’ll upload the location of the Hudson Jump Hole into your Nav Map
+S 251633 I’ll upload the location of the Magellan Jump Hole into your Nav Map
+S 251634 I’ll upload the location of the Cortez Jump Hole into your Nav Map
+S 251635 I’ll upload the location of the Kepler Jump Hole into your Nav Map
+S 251636 I’ll upload the location of the Galileo Jump Hole into your Nav Map
+S 251637 I’ll upload the location of the New Tokyo Jump Hole into your Nav Map
+S 251638 I’ll upload the location of the Shikoku Jump Hole into your Nav Map
+S 251639 I’ll upload the location of the Kyushu Jump Hole into your Nav Map
+S 251640 I’ll upload the location of the Honshu Jump Hole into your Nav Map
+S 251641 I’ll upload the location of the New York Jump Hole into your Nav Map
+S 251642 I’ll upload the location of the California Jump Hole into your Nav Map
+S 251643 I’ll upload the location of the Colorado Jump Hole into your Nav Map
+S 251644 I’ll upload the location of the Texas Jump Hole into your Nav Map
+S 251645 I’ll upload the location of the New Berlin Jump Hole into your Nav Map
+S 251646 I’ll upload the location of the Hamburg Jump Hole into your Nav Map
+S 251647 I’ll upload the location of the Stuttgart Jump Hole into your Nav Map
+S 251648 I’ll upload the location of the Frankfurt Jump Hole into your Nav Map
+S 251649 I’ll upload the location of the Dresden Jump Hole into your Nav Map
+S 251650 I’ll upload all of the info on Planet New London into your Neural Net
+S 251651 I’ll upload all of the info on the Southampton Shipyard into your Neural Net
+S 251652 I’ll upload all of the info on the battleship Suffolk into your Neural Net
+S 251653 I’ll upload all of the info on the Waterloo Station into your Neural Net
+S 251654 I’ll upload all of the info on the Canterbury Station into your Neural Net
+S 251655 I’ll upload all of the info on the Thames Outpost into your Neural Net
+S 251656 I’ll upload all of the info on the Kensington Shipping Platform into your Neural Net
+S 251657 I’ll upload all of the info on the Trafalgar Base into your Neural Net
+S 251658 I’ll upload all of the info on the BPA Newgate into your Neural Net
+S 251659 I’ll upload all of the info on the Birmingham Station into your Neural Net
+S 251660 I’ll upload all of the info on the Sheffield Station into your Neural Net
+S 251661 I’ll upload all of the info on the Liverpool Border Station into your Neural Net
+S 251662 I’ll upload all of the info on the Kingston Border Station into your Neural Net
+S 251663 I’ll upload all of the info on Planet Cambridge into your Neural Net
+S 251664 I’ll upload all of the info on the Cambridge Research Station into your Neural Net
+S 251665 I’ll upload all of the info on the battleship Norfolk into your Neural Net
+S 251666 I’ll upload all of the info on the Cardiff Mining Facility into your Neural Net
+S 251667 I’ll upload all of the info on Planet Leeds into your Neural Net
+S 251668 I’ll upload all of the info on the Stokes Mining Station into your Neural Net
+S 251669 I’ll upload all of the info on the battleship York into your Neural Net
+S 251670 I’ll upload all of the info on the Glasgow Outpost into your Neural Net
+S 251671 I’ll upload all of the info on LD-14 into your Neural Net
+S 251672 I’ll upload all of the info on the Durham Border Station into your Neural Net
+S 251673 I’ll upload all of the info on the battleship Hood into your Neural Net
+S 251674 I’ll upload all of the info on the Mining Station Glorious into your Neural Net
+S 251675 I’ll upload all of the info on the Graves Station into your Neural Net
+S 251676 I’ll upload all of the info on the battleship Essex into your Neural Net
+S 251677 I’ll upload all of the info on the Arranmore Base into your Neural Net
+S 251678 I’ll upload all of the info on the luxury liner Shetland into your Neural Net
+S 251679 I’ll upload all of the info on the Aberdeen Border Station into your Neural Net
+S 251680 I’ll upload all of the info on the Gaian Islay Base into your Neural Net
+S 251681 I’ll upload all of the info on the Perth Station into your Neural Net
+S 251682 I’ll upload all of the info on Freeport 1 into your Neural Net
+S 251683 I’ll upload all of the info on the Rügen Station into your Neural Net
+S 251684 I’ll upload all of the info on the Douglas Station into your Neural Net
+S 251685 I’ll upload all of the info on the Corsair Cadiz Base into your Neural Net
+S 251686 I’ll upload all of the info on the Hessian Ronneburg Base into your Neural Net
+S 251687 I’ll upload all of the info on the Freistadt Base into your Neural Net
+S 251688 I’ll upload all of the info on the Briesen Mining Facility into your Neural Net
+S 251689 I’ll upload all of the info on the Elbich Mining Facility into your Neural Net
+S 251690 I’ll upload all of the info on the Solarius Station into your Neural Net
+S 251691 I’ll upload all of the info on the Hessian Freital Base into your Neural Net
+S 251692 I’ll upload all of the info on the gas miner Naha into your Neural Net
+S 251693 I’ll upload all of the info on the Helgoland Station into your Neural Net
+S 251694 I’ll upload all of the info on Planet Kurile into your Neural Net
+S 251695 I’ll upload all of the info on the Atka Research Center into your Neural Net
+S 251696 I’ll upload all of the info on the luxury liner Hawaii into your Neural Net
+S 251697 I’ll upload all of the info on the gas miner Ogashawa into your Neural Net
+S 251698 I’ll upload all of the info on the Outcast Cali Base into your Neural Net
+S 251699 I’ll upload all of the info on the Tau-31 Gate construction site into your Neural Net
+S 251700 I’ll upload all of the info on the Java Station into your Neural Net
+S 251701 I’ll upload all of the info on the Nago Station into your Neural Net
+S 251702 I’ll upload all of the info on the Shinkaku Station into your Neural Net
+S 251703 I’ll upload all of the info on Freeport 6 into your Neural Net
+S 251704 I’ll upload all of the info on Planet Harris into your Neural Net
+S 251705 I’ll upload all of the info on the Holman Outpost into your Neural Net
+S 251706 I’ll upload all of the info on Freeport 10 into your Neural Net
+S 251707 I’ll upload all of the info on the Falkland Base into your Neural Net
+S 251708 I’ll upload all of the info on the Outcast Ruiz Base into your Neural Net
+S 251709 I’ll upload all of the info on the Corsair Leon Base into your Neural Net
+S 251710 I’ll upload all of the info on Freeport 5 into your Neural Net
+S 251711 I’ll upload all of the info on Freeport 9 into your Neural Net
+S 251712 I’ll upload all of the info on Planet Malta into your Neural Net
+S 251713 I’ll upload all of the info on Planet Crete into your Neural Net
+S 251714 I’ll upload all of the info on the Tripoli Shipyard into your Neural Net
+S 251715 I’ll upload all of the info on the Unioner Pacifica Base into your Neural Net
+S 251716 I’ll upload all of the info on Freeport 2 into your Neural Net
+S 251717 I’ll upload all of the info on the Xeno Barrow Base into your Neural Net
+S 251718 I’ll upload all of the info on the Rogue Dawson Base into your Neural Net
+S 251719 I’ll upload all of the info on Freeport 4 into your Neural Net
+S 251720 I’ll upload all of the info on the Lane Hacker Mactan Base into your Neural Net
+S 251721 I’ll upload all of the info on Planet Curaçao into your Neural Net
+S 251722 I’ll upload all of the info on the Rogue Montezuma Base into your Neural Net
+S 251723 I’ll upload all of the info on the Ames Research Station into your Neural Net
+S 251724 I’ll upload all of the info on the Xeno Nome Base into your Neural Net
+S 251725 I’ll upload all of the info on the Lane Hacker Leiden Base into your Neural Net
+S 251726 I’ll upload all of the info on the Rogue Padua Base into your Neural Net
+S 251727 I’ll upload all of the info on Planet New Tokyo into your Neural Net
+S 251728 I’ll upload all of the info on the Narita Outpost into your Neural Net
+S 251729 I’ll upload all of the info on the Yokohama Shipyard into your Neural Net
+S 251730 I’ll upload all of the info on the Roppongi Station into your Neural Net
+S 251731 I’ll upload all of the info on the Shinagawa Station into your Neural Net
+S 251732 I’ll upload all of the info on the Shinjuku Station into your Neural Net
+S 251733 I’ll upload all of the info on the Kabukicho Depot into your Neural Net
+S 251734 I’ll upload all of the info on the Fuchu Prison into your Neural Net
+S 251735 I’ll upload all of the info on the battleship Myoko into your Neural Net
+S 251736 I’ll upload all of the info on the Deshima Station into your Neural Net
+S 251737 I’ll upload all of the info on Planet Junyo into your Neural Net
+S 251738 I’ll upload all of the info on the Ohashi Border Station into your Neural Net
+S 251739 I’ll upload all of the info on Planet Kyushu into your Neural Net
+S 251740 I’ll upload all of the info on the Tsushima Depot into your Neural Net
+S 251741 I’ll upload all of the info on the battleship Nagumo into your Neural Net
+S 251742 I’ll upload all of the info on the Nansei Research Complex into your Neural Net
+S 251743 I’ll upload all of the info on the Kagoshima Depot into your Neural Net
+S 251744 I’ll upload all of the info on Planet Honshu into your Neural Net
+S 251745 I’ll upload all of the info on the Osaka Storage Facility into your Neural Net
+S 251746 I’ll upload all of the info on the Yukawa Shipyard into your Neural Net
+S 251747 I’ll upload all of the info on the Kansai Research Station into your Neural Net
+S 251748 I’ll upload all of the info on the Aomori Station into your Neural Net
+S 251749 I’ll upload all of the info on the Akita Border Station into your Neural Net
+S 251750 I’ll upload all of the info on the battleship Matsumoto into your Neural Net
+S 251751 I’ll upload all of the info on the GC Ainu Depot into your Neural Net
+S 251752 I’ll upload all of the info on the Chugoku Gate construction site into your Neural Net
+S 251753 I’ll upload all of the info on the Sapporo Station into your Neural Net
+S 251754 I’ll upload all of the info on Planet Pittsburgh into your Neural Net
+S 251755 I’ll upload all of the info on the battleship Missouri into your Neural Net
+S 251756 I’ll upload all of the info on the Trenton Outpost into your Neural Net
+S 251757 I’ll upload all of the info on the Norfolk Shipyard into your Neural Net
+S 251758 I’ll upload all of the info on the Newark Station into your Neural Net
+S 251759 I’ll upload all of the info on the West Point Military Academy into your Neural Net
+S 251760 I’ll upload all of the info on Detroit Munitions into your Neural Net
+S 251761 I’ll upload all of the info on Ft. Bush into your Neural Net
+S 251762 I’ll upload all of the info on the Rogue Buffalo Base into your Neural Net
+S 251763 I’ll upload all of the info on the Junker Rochester Base into your Neural Net
+S 251764 I’ll upload all of the info on the Baltimore Shipyard into your Neural Net
+S 251765 I’ll upload all of the info on Planet Los Angeles into your Neural Net
+S 251766 I’ll upload all of the info on Planet California Minor into your Neural Net
+S 251767 I’ll upload all of the info on the battleship Yukon into your Neural Net
+S 251768 I’ll upload all of the info on the Willard Research Station into your Neural Net
 
-S 251770 Iï¿½ll upload all of the info on the San Diego Border Station into your Neural Net
-S 251771 Iï¿½ll upload all of the info on the Rogue Alcatraz Base into your Neural Net
-S 251772 Iï¿½ll upload all of the info on Planet Denver into your Neural Net
-S 251773 Iï¿½ll upload all of the info on the battleship Rio Grande into your Neural Net
-S 251774 Iï¿½ll upload all of the info on the Xeno Ouray Base into your Neural Net
-S 251775 Iï¿½ll upload all of the info on the Pueblo Station into your Neural Net
-S 251776 Iï¿½ll upload all of the info on Planet Houston into your Neural Net
-S 251777 Iï¿½ll upload all of the info on the LPI Huntsville into your Neural Net
-S 251778 Iï¿½ll upload all of the info on the battleship Mississippi into your Neural Net
-S 251779 Iï¿½ll upload all of the info on the Junker Beaumont Base into your Neural Net
-S 251780 Iï¿½ll upload all of the info on the LPI Sugarland into your Neural Net
-S 251781 Iï¿½ll upload all of the info on Planet New Berlin into your Neural Net
-S 251782 Iï¿½ll upload all of the info on the Oder Shipyard into your Neural Net
-S 251783 Iï¿½ll upload all of the info on The Ring into your Neural Net
-S 251784 Iï¿½ll upload all of the info on the Bonn Station into your Neural Net
-S 251785 Iï¿½ll upload all of the info on the Dortmund Station into your Neural Net
-S 251786 Iï¿½ll upload all of the info on the Essen Station into your Neural Net
-S 251787 Iï¿½ll upload all of the info on the Brandenburg Border Station into your Neural Net
-S 251788 Iï¿½ll upload all of the info on the Junker Kreuzberg Base into your Neural Net
-S 251789 Iï¿½ll upload all of the info on Planet Hamburg into your Neural Net
-S 251790 Iï¿½ll upload all of the info on the battleship Westfalen into your Neural Net
-S 251791 Iï¿½ll upload all of the info on the Vierlande Prison into your Neural Net
-S 251792 Iï¿½ll upload all of the info on the Alster Shipyard into your Neural Net
-S 251793 Iï¿½ll upload all of the info on the Altona Station into your Neural Net
-S 251794 Iï¿½ll upload all of the info on the Lï¿½beck Border Station into your Neural Net
-S 251795 Iï¿½ll upload all of the info on Planet Stuttgart into your Neural Net
-S 251796 Iï¿½ll upload all of the info on Planet Baden-Baden into your Neural Net
-S 251797 Iï¿½ll upload all of the info on the Freiburg Station into your Neural Net
-S 251798 Iï¿½ll upload all of the info on the Ulm Border Station into your Neural Net
-S 251799 Iï¿½ll upload all of the info on the Konstanz Border Station into your Neural Net
-S 251800 Iï¿½ll upload all of the info on the LWB Darmstadt Base into your Neural Net
-S 251801 Iï¿½ll upload all of the info on Planet Holstein into your Neural Net
-S 251802 Iï¿½ll upload all of the info on the Mainz Storage Facility into your Neural Net
-S 251803 Iï¿½ll upload all of the info on the Mannheim Station into your Neural Net
-S 251804 Iï¿½ll upload all of the info on the Fulda Border Station into your Neural Net
-S 251805 Iï¿½ll upload all of the info on the Bundschuh Bruchsal Base into your Neural Net
-S 251806 Iï¿½ll upload all of the info on the Leipzig Station into your Neural Net
-S 251807 Iï¿½ll upload all of the info on the Bautzen Station into your Neural Net
-S 251808 Iï¿½ll upload all of the info on the Pirna Border Station into your Neural Net
-S 251809 Iï¿½ll upload all of the info on the Hessian Vogtland Base into your Neural Net
-S 251810 Iï¿½ll upload all of the info on the Yanagi Depot into your Neural Net
-S 251811 Iï¿½ll upload all of the info on the Blood Dragon Kyoto Base into your Neural Net
-S 251812 Iï¿½ll upload all of the info on Planet Manhattan into your Neural Net
+S 251770 I’ll upload all of the info on the San Diego Border Station into your Neural Net
+S 251771 I’ll upload all of the info on the Rogue Alcatraz Base into your Neural Net
+S 251772 I’ll upload all of the info on Planet Denver into your Neural Net
+S 251773 I’ll upload all of the info on the battleship Rio Grande into your Neural Net
+S 251774 I’ll upload all of the info on the Xeno Ouray Base into your Neural Net
+S 251775 I’ll upload all of the info on the Pueblo Station into your Neural Net
+S 251776 I’ll upload all of the info on Planet Houston into your Neural Net
+S 251777 I’ll upload all of the info on the LPI Huntsville into your Neural Net
+S 251778 I’ll upload all of the info on the battleship Mississippi into your Neural Net
+S 251779 I’ll upload all of the info on the Junker Beaumont Base into your Neural Net
+S 251780 I’ll upload all of the info on the LPI Sugarland into your Neural Net
+S 251781 I’ll upload all of the info on Planet New Berlin into your Neural Net
+S 251782 I’ll upload all of the info on the Oder Shipyard into your Neural Net
+S 251783 I’ll upload all of the info on The Ring into your Neural Net
+S 251784 I’ll upload all of the info on the Bonn Station into your Neural Net
+S 251785 I’ll upload all of the info on the Dortmund Station into your Neural Net
+S 251786 I’ll upload all of the info on the Essen Station into your Neural Net
+S 251787 I’ll upload all of the info on the Brandenburg Border Station into your Neural Net
+S 251788 I’ll upload all of the info on the Junker Kreuzberg Base into your Neural Net
+S 251789 I’ll upload all of the info on Planet Hamburg into your Neural Net
+S 251790 I’ll upload all of the info on the battleship Westfalen into your Neural Net
+S 251791 I’ll upload all of the info on the Vierlande Prison into your Neural Net
+S 251792 I’ll upload all of the info on the Alster Shipyard into your Neural Net
+S 251793 I’ll upload all of the info on the Altona Station into your Neural Net
+S 251794 I’ll upload all of the info on the Lübeck Border Station into your Neural Net
+S 251795 I’ll upload all of the info on Planet Stuttgart into your Neural Net
+S 251796 I’ll upload all of the info on Planet Baden-Baden into your Neural Net
+S 251797 I’ll upload all of the info on the Freiburg Station into your Neural Net
+S 251798 I’ll upload all of the info on the Ulm Border Station into your Neural Net
+S 251799 I’ll upload all of the info on the Konstanz Border Station into your Neural Net
+S 251800 I’ll upload all of the info on the LWB Darmstadt Base into your Neural Net
+S 251801 I’ll upload all of the info on Planet Holstein into your Neural Net
+S 251802 I’ll upload all of the info on the Mainz Storage Facility into your Neural Net
+S 251803 I’ll upload all of the info on the Mannheim Station into your Neural Net
+S 251804 I’ll upload all of the info on the Fulda Border Station into your Neural Net
+S 251805 I’ll upload all of the info on the Bundschuh Bruchsal Base into your Neural Net
+S 251806 I’ll upload all of the info on the Leipzig Station into your Neural Net
+S 251807 I’ll upload all of the info on the Bautzen Station into your Neural Net
+S 251808 I’ll upload all of the info on the Pirna Border Station into your Neural Net
+S 251809 I’ll upload all of the info on the Hessian Vogtland Base into your Neural Net
+S 251810 I’ll upload all of the info on the Yanagi Depot into your Neural Net
+S 251811 I’ll upload all of the info on the Blood Dragon Kyoto Base into your Neural Net
+S 251812 I’ll upload all of the info on Planet Manhattan into your Neural Net
 
-S 251909 Iï¿½ll sell you the location of a Liberty Rogue wreck in the Badlands
-S 251910 Iï¿½ll sell you the location of a Bounty Hunter wreck in the Badlands
-S 251911 Iï¿½ll sell you the location of a lost Liberty Navy patrol in the Badlands
-S 251912 Iï¿½ll sell you the location of an Outcast wreck in the Tahoe Ice Cloud
-S 251913 Iï¿½ll sell you the location of an old wreck in the Grande Negra
-S 251914 Iï¿½ll sell you the location of an old storage depot in the Grande Negra
-S 251915 Iï¿½ll sell you the location of a Bounty Hunter wreck in the Pequeï¿½a Negra
-S 251916 Iï¿½ll sell you the location of a Liberty Rogue wreck in the Pequeï¿½a Negra
-S 251917 Iï¿½ll sell you the location of a Molly wreck in the Cumbria Field
-S 251918 Iï¿½ll sell you the location of an Outcast wreck in the Southampton Debris Field
-S 251919 Iï¿½ll sell you the location of a Corsair wreck in the Somerset Field
-S 251920 Iï¿½ll sell you the location of a Corsair wreck in the Grasmere Cloud
-S 251921 Iï¿½ll sell you the location of a Bowex wreck in the Grasmere Cloud
-S 251922 Iï¿½ll sell you the location of an Outcast smuggler wreck in the West Leeds Smog Cloud
-S 251923 Iï¿½ll sell you the location of an Outcast wreck in the LD-14 Asteroid Field
-S 251924 Iï¿½ll sell you the location of some old Bretonia Armed Forces wrecks in the Molly Gold Field
-S 251925 Iï¿½ll sell you the location of a Molly wreck in the GS&M field
-S 251926 Iï¿½ll sell you the location of a Hogosha wreck in the Saiun Cloud
-S 251927 Iï¿½ll sell you the location of a Golden C. wreck in the Shiun Cloud
-S 251928 Iï¿½ll sell you the location of a Blood Dragon wreck in the Ohka Dust Field
-S 251929 Iï¿½ll sell you the location of a Golden C. wreck in the Seiran Dust Cloud
-S 251930 Iï¿½ll sell you the location of a Blood Dragon wreck in the Chuyu Cloud
-S 251931 Iï¿½ll sell you the location of a Corsair wreck in the Hiryo Cloud
-S 251932 Iï¿½ll sell you the location of a Deep Space Engineering wreck in the Kayo Cloud
-S 251933 Iï¿½ll sell you the location of several Kusari Naval Forces wrecks in the Kayo Cloud
-S 251934 Iï¿½ll sell you the location of several wrecks in the Ruhr radioactive area
-S 251935 Iï¿½ll sell you the location of a lost Rheinland Police patrol in the Westnebel
-S 251936 Iï¿½ll sell you the location of an Orbital Spa wreck in the Ostnebel
-S 251937 Iï¿½ll sell you the location of a Red Hessian wreck in the Westnebel
-S 251938 Iï¿½ll sell you the location of a Synth Foods wreck in the Ostnebel
-S 251939 Iï¿½ll sell you the location of an old Krï¿½ger wreck in the Giftnebel
-S 251940 Iï¿½ll sell you the location of a Xeno wreck near the Unioner Base
-S 251941 Iï¿½ll sell you the location of a Universal wreck in the Barrier Cloud
-S 251942 Iï¿½ll sell you the location of a Bowex wreck in the Roatan Cloud
-S 251943 Iï¿½ll sell you the location of a Universal wreck in the Matsumoto Cloud
-S 251944 Iï¿½ll sell you the location of a Samura wreck in the Matsumoto Cloud
-S 251945 Iï¿½ll sell you the location of a Samura wreck in the Matsumoto Cloud
-S 251946 Iï¿½ll sell you the location of a Liberty Rogue wreck in the Reppu Cloud
-S 251947 Iï¿½ll sell you the location of a Cryer wreck in the Denko Cloud
-S 251948 Iï¿½ll sell you the location of the Hessian and Corsair wrecks in the battlefield
-S 251949 Iï¿½ll sell you the location of a Republican wreck in the Ebersfelde
-S 251950 Iï¿½ll sell you the location of several Corsair wrecks in the Grubenfeld
-S 251951 Iï¿½ll sell you the location of a Krï¿½ger wreck in the Fï¿½rstenfelde
-S 251952 Iï¿½ll sell you the location of several wrecks in the Von Rohe Belt
-S 251953 Iï¿½ll sell you the location of many old Rheinland Imperial Navy wrecks in the Yanagi Cloud
-S 251954 Iï¿½ll sell you the location of old Rheinland Military escorts north of the Yanagi Pocket
-S 251955 Iï¿½ll sell you the location of an old Krï¿½ger storage depot in Sigma-13
-S 251956 Iï¿½ll sell you the location of a Cryer wreck in the Kunashir cloud
-S 251957 Iï¿½ll sell you the location of a Bounty Hunter wreck in the Kunashir Cloud
-S 251958 Iï¿½ll sell you the location of an Outcast wreck in the Hiyo Cloud
-S 251959 Iï¿½ll sell you the location of a GMG wreck in the Donryu Cloud
-S 251960 Iï¿½ll sell you the location of a Corsair wreck in the Gikka Dust Field
-S 251961 Iï¿½ll sell you the location of a Bounty Hunter wreck near Cali
-S 251962 Iï¿½ll sell you the location of a BMM wreck in the Tau-23 minefield
-S 251963 Iï¿½ll sell you the location of a DSE wreck in the northwestern area of Tau-31
-S 251964 Iï¿½ll sell you the location of a Gaian wreck in the northern part of Tau-31
-S 251965 Iï¿½ll sell you the location of a Bounty Hunter wreck in the northern part of Tau-37
-S 251966 Iï¿½ll sell you the location of an IMG wreck near the Falkland mining area
-S 251967 Iï¿½ll sell you the location of several GMG wrecks in the Omicron Beta Zone
-S 251968 Iï¿½ll sell you the location of a Bounty Hunter wreck in the Omicron Beta Zone
-S 251969 Iï¿½ll sell you the location of a Hessian wreck in the Omega-41 minefields
-S 251970 Iï¿½ll sell you the location of an IMG wreck in the Omega-41 Fragment Field
-S 251971 Iï¿½ll sell you the location of an old wreck in the Amarus Cloud
-S 251972 Iï¿½ll sell you the location of a Bounty Hunter wreck in the Napo Cloud
-S 251973 Iï¿½ll sell you the location of a Bounty Hunter wreck in Omicron Alpha
-S 251974 Iï¿½ll sell you the location of the Outcast Burial Grounds in the Siniestre Cloud
-S 251975 Iï¿½ll sell you the location of a Bounty Hunter wreck in the Gredos Cloud
-S 251976 Iï¿½ll sell you the location of a large number of Corsair wrecks in the Malvada Cloud
+S 251909 I’ll sell you the location of a Liberty Rogue wreck in the Badlands
+S 251910 I’ll sell you the location of a Bounty Hunter wreck in the Badlands
+S 251911 I’ll sell you the location of a lost Liberty Navy patrol in the Badlands
+S 251912 I’ll sell you the location of an Outcast wreck in the Tahoe Ice Cloud
+S 251913 I’ll sell you the location of an old wreck in the Grande Negra
+S 251914 I’ll sell you the location of an old storage depot in the Grande Negra
+S 251915 I’ll sell you the location of a Bounty Hunter wreck in the Pequeña Negra
+S 251916 I’ll sell you the location of a Liberty Rogue wreck in the Pequeña Negra
+S 251917 I’ll sell you the location of a Molly wreck in the Cumbria Field
+S 251918 I’ll sell you the location of an Outcast wreck in the Southampton Debris Field
+S 251919 I’ll sell you the location of a Corsair wreck in the Somerset Field
+S 251920 I’ll sell you the location of a Corsair wreck in the Grasmere Cloud
+S 251921 I’ll sell you the location of a Bowex wreck in the Grasmere Cloud
+S 251922 I’ll sell you the location of an Outcast smuggler wreck in the West Leeds Smog Cloud
+S 251923 I’ll sell you the location of an Outcast wreck in the LD-14 Asteroid Field
+S 251924 I’ll sell you the location of some old Bretonia Armed Forces wrecks in the Molly Gold Field
+S 251925 I’ll sell you the location of a Molly wreck in the GS&M field
+S 251926 I’ll sell you the location of a Hogosha wreck in the Saiun Cloud
+S 251927 I’ll sell you the location of a Golden C. wreck in the Shiun Cloud
+S 251928 I’ll sell you the location of a Blood Dragon wreck in the Ohka Dust Field
+S 251929 I’ll sell you the location of a Golden C. wreck in the Seiran Dust Cloud
+S 251930 I’ll sell you the location of a Blood Dragon wreck in the Chuyu Cloud
+S 251931 I’ll sell you the location of a Corsair wreck in the Hiryo Cloud
+S 251932 I’ll sell you the location of a Deep Space Engineering wreck in the Kayo Cloud
+S 251933 I’ll sell you the location of several Kusari Naval Forces wrecks in the Kayo Cloud
+S 251934 I’ll sell you the location of several wrecks in the Ruhr radioactive area
+S 251935 I’ll sell you the location of a lost Rheinland Police patrol in the Westnebel
+S 251936 I’ll sell you the location of an Orbital Spa wreck in the Ostnebel
+S 251937 I’ll sell you the location of a Red Hessian wreck in the Westnebel
+S 251938 I’ll sell you the location of a Synth Foods wreck in the Ostnebel
+S 251939 I’ll sell you the location of an old Krüger wreck in the Giftnebel
+S 251940 I’ll sell you the location of a Xeno wreck near the Unioner Base
+S 251941 I’ll sell you the location of a Universal wreck in the Barrier Cloud
+S 251942 I’ll sell you the location of a Bowex wreck in the Roatan Cloud
+S 251943 I’ll sell you the location of a Universal wreck in the Matsumoto Cloud
+S 251944 I’ll sell you the location of a Samura wreck in the Matsumoto Cloud
+S 251945 I’ll sell you the location of a Samura wreck in the Matsumoto Cloud
+S 251946 I’ll sell you the location of a Liberty Rogue wreck in the Reppu Cloud
+S 251947 I’ll sell you the location of a Cryer wreck in the Denko Cloud
+S 251948 I’ll sell you the location of the Hessian and Corsair wrecks in the battlefield
+S 251949 I’ll sell you the location of a Republican wreck in the Ebersfelde
+S 251950 I’ll sell you the location of several Corsair wrecks in the Grubenfeld
+S 251951 I’ll sell you the location of a Krüger wreck in the Fürstenfelde
+S 251952 I’ll sell you the location of several wrecks in the Von Rohe Belt
+S 251953 I’ll sell you the location of many old Rheinland Imperial Navy wrecks in the Yanagi Cloud
+S 251954 I’ll sell you the location of old Rheinland Military escorts north of the Yanagi Pocket
+S 251955 I’ll sell you the location of an old Krüger storage depot in Sigma-13
+S 251956 I’ll sell you the location of a Cryer wreck in the Kunashir cloud
+S 251957 I’ll sell you the location of a Bounty Hunter wreck in the Kunashir Cloud
+S 251958 I’ll sell you the location of an Outcast wreck in the Hiyo Cloud
+S 251959 I’ll sell you the location of a GMG wreck in the Donryu Cloud
+S 251960 I’ll sell you the location of a Corsair wreck in the Gikka Dust Field
+S 251961 I’ll sell you the location of a Bounty Hunter wreck near Cali
+S 251962 I’ll sell you the location of a BMM wreck in the Tau-23 minefield
+S 251963 I’ll sell you the location of a DSE wreck in the northwestern area of Tau-31
+S 251964 I’ll sell you the location of a Gaian wreck in the northern part of Tau-31
+S 251965 I’ll sell you the location of a Bounty Hunter wreck in the northern part of Tau-37
+S 251966 I’ll sell you the location of an IMG wreck near the Falkland mining area
+S 251967 I’ll sell you the location of several GMG wrecks in the Omicron Beta Zone
+S 251968 I’ll sell you the location of a Bounty Hunter wreck in the Omicron Beta Zone
+S 251969 I’ll sell you the location of a Hessian wreck in the Omega-41 minefields
+S 251970 I’ll sell you the location of an IMG wreck in the Omega-41 Fragment Field
+S 251971 I’ll sell you the location of an old wreck in the Amarus Cloud
+S 251972 I’ll sell you the location of a Bounty Hunter wreck in the Napo Cloud
+S 251973 I’ll sell you the location of a Bounty Hunter wreck in Omicron Alpha
+S 251974 I’ll sell you the location of the Outcast Burial Grounds in the Siniestre Cloud
+S 251975 I’ll sell you the location of a Bounty Hunter wreck in the Gredos Cloud
+S 251976 I’ll sell you the location of a large number of Corsair wrecks in the Malvada Cloud
 
 S 252609 \ \.
 S 252610 \ \.
@@ -10227,7 +10227,7 @@ S 259615 MINING STATION GLORIOUS, DUBLIN SYSTEM.
 S 259616 PLANET LEEDS, LEEDS SYSTEM.
 S 259617 CALI BASE, TAU-23 SYSTEM.
 S 259618 KYOTO BASE, CHUGOKU SYSTEM.
-S 259619 TEKAGIï¿½S BASE, TOHOKU SYSTEM.
+S 259619 TEKAGI’S BASE, TOHOKU SYSTEM.
 S 259620 PLANET HOLSTEIN, FRANKFURT SYSTEM.
 S 259621 BRUCHSAL BASE, FRANKFURT SYSTEM.
 S 259622 BATTLESHIP OSIRIS, NEW YORK SYSTEM.
@@ -10240,18 +10240,18 @@ S 259628 PLANET MANHATTAN, NEW YORK SYSTEM. FOUR WEEKS LATER.
 S 259629 BATTLESHIP OSIRIS, TEXAS SYSTEM.
 S 259630 BATTLESHIP OSIRIS, OMICRON MINOR SYSTEM.
 
-S 260608 California ï¿½> New York
-S 260609 California ï¿½> Cortez
-S 260610 California ï¿½> Magellan
+S 260608 California –> New York
+S 260609 California –> Cortez
+S 260610 California –> Magellan
 S 260611 Cortez Jump Hole
 S 260612 Texas Jump Hole
 S 260613 \ \.
 S 260614 \ \.
 S 260615 \ \.
 S 260616 \ \.
-S 260617 Colorado ï¿½> Kepler
-S 260618 Colorado ï¿½> Galileo
-S 260619 Colorado ï¿½> New York
+S 260617 Colorado –> Kepler
+S 260618 Colorado –> Galileo
+S 260619 Colorado –> New York
 S 260620 Kepler Jump Hole
 S 260621 Galileo Jump Hole
 S 260622 New York Jump Hole
@@ -10261,19 +10261,19 @@ S 260625 \ \.
 S 260626 \ \.
 S 260627 \ \.
 S 260628 \ \.
-S 260629 Texas ï¿½> New York
-S 260630 Texas ï¿½> Bering
-S 260631 Texas ï¿½> Hudson
+S 260629 Texas –> New York
+S 260630 Texas –> Bering
+S 260631 Texas –> Hudson
 S 260632 New York Jump Hole
 S 260633 Hudson Jump Hole
 S 260634 California Jump Hole
 S 260635 \ \.
 S 260636 \ \.
 S 260637 \ \.
-S 260638 New London ï¿½> Manchester
-S 260639 New London ï¿½> Cambridge
-S 260640 New London ï¿½> Leeds
-S 260641 New London ï¿½> Dublin
+S 260638 New London –> Manchester
+S 260639 New London –> Cambridge
+S 260640 New London –> Leeds
+S 260641 New London –> Dublin
 S 260642 Cambridge Jump Hole
 S 260643 Leeds Jump Hole
 S 260644 Dublin Jump Hole
@@ -10285,46 +10285,46 @@ S 260649 \ \.
 S 260650 \ \.
 S 260651 \ \.
 S 260652 \ \.
-S 260653 Manchester ï¿½> New London
-S 260654 Manchester ï¿½> Magellan
-S 260655 Manchester ï¿½> Cortez
+S 260653 Manchester –> New London
+S 260654 Manchester –> Magellan
+S 260655 Manchester –> Cortez
 S 260656 Leeds Jump Hole
 S 260657 Magellan Jump Hole
 S 260658 \ \.
 S 260659 \ \.
 S 260660 \ \.
 S 260661 \ \.
-S 260662 Cambridge ï¿½> New London
+S 260662 Cambridge –> New London
 S 260663 New London Jump Hole
-S 260664 Cambridge ï¿½> Omega-3
+S 260664 Cambridge –> Omega-3
 S 260665 Omega-5 Jump Hole
 S 260666 \ \.
 S 260667 \ \.
 S 260668 \ \.
 S 260669 \ \.
 S 260670 \ \.
-S 260671 Leeds ï¿½> New London
+S 260671 Leeds –> New London
 S 260672 New London Jump Hole
 S 260673 Manchester Jump Hole
-S 260674 Leeds ï¿½> Edinburgh
+S 260674 Leeds –> Edinburgh
 S 260675 Edinburgh Jump Hole
-S 260676 Leeds ï¿½> Tau-31
+S 260676 Leeds –> Tau-31
 S 260677 \ \.
 S 260678 \ \.
 S 260679 \ \.
 S 260680 \ \.
 S 260681 \ \.
-S 260682 Dublin ï¿½> New London
+S 260682 Dublin –> New London
 S 260683 New London Jump Hole
-S 260684 Edinburgh ï¿½> Leeds
+S 260684 Edinburgh –> Leeds
 S 260685 Leeds Jump Hole
 S 260686 Tau-31 Jump Hole
-S 260687 New Tokyo ï¿½> Shikoku
-S 260688 New Tokyo ï¿½> Kyushu
+S 260687 New Tokyo –> Shikoku
+S 260688 New Tokyo –> Kyushu
 S 260689 Kyushu Jump Hole
-S 260690 New Tokyo ï¿½> Honshu
+S 260690 New Tokyo –> Honshu
 S 260691 Honshu Jump Hole
-S 260692 New Tokyo ï¿½> Hokkaido
+S 260692 New Tokyo –> Hokkaido
 S 260693 \ \.
 S 260694 \ \.
 S 260695 \ \.
@@ -10334,29 +10334,29 @@ S 260698 \ \.
 S 260699 \ \.
 S 260700 \ \.
 S 260701 \ \.
-S 260702 Shikoku ï¿½> Kepler
-S 260703 Shikoku ï¿½> Galileo
+S 260702 Shikoku –> Kepler
+S 260703 Shikoku –> Galileo
 S 260704 Galileo Jump Hole
-S 260705 Shikoku ï¿½> New Tokyo
+S 260705 Shikoku –> New Tokyo
 S 260706 Kyushu Jump Hole
 S 260707 \ \.
 S 260708 \ \.
 S 260709 \ \.
 S 260710 \ \.
 S 260711 Tau-23 Jump Hole
-S 260712 Kyushu ï¿½> Tau-29
-S 260713 Kyushu ï¿½> New Tokyo
+S 260712 Kyushu –> Tau-29
+S 260713 Kyushu –> New Tokyo
 S 260714 New Tokyo Jump Hole
 S 260715 Shikoku Jump Hole
 S 260716 Hokkaido Jump Hole
 S 260717 \ \.
 S 260718 \ \.
 S 260719 \ \.
-S 260720 Honshu ï¿½> Sigma-13
+S 260720 Honshu –> Sigma-13
 S 260721 Sigma-13 Jump Hole
-S 260722 Honshu ï¿½> Sigma-19
+S 260722 Honshu –> Sigma-19
 S 260723 Sigma-19 Jump Hole
-S 260724 Honshu ï¿½> New Tokyo
+S 260724 Honshu –> New Tokyo
 S 260725 New Tokyo Jump Hole
 S 260726 Chugoku Jump Hole
 S 260727 \ \.
@@ -10368,7 +10368,7 @@ S 260732 \ \.
 S 260733 \ \.
 S 260734 \ \.
 S 260735 \ \.
-S 260736 Hokkaido ï¿½> New Tokyo
+S 260736 Hokkaido –> New Tokyo
 S 260737 Kyushu Jump Hole
 S 260738 Chugoku Jump Hole
 S 260739 Tohoku Jump Hole
@@ -10377,11 +10377,11 @@ S 260741 Hokkaido Jump Hole
 S 260742 Tohoku Jump Hole
 S 260743 Hokkaido Jump Hole
 S 260744 Chugoku Jump Hole
-S 260745 New Berlin ï¿½> Hamburg
+S 260745 New Berlin –> Hamburg
 S 260746 Hamburg Jump Hole
-S 260747 New Berlin ï¿½> Stuttgart
-S 260748 New Berlin ï¿½> Frankfurt
-S 260749 New Berlin ï¿½> Dresden
+S 260747 New Berlin –> Stuttgart
+S 260748 New Berlin –> Frankfurt
+S 260749 New Berlin –> Dresden
 S 260750 Dresden Jump Hole
 S 260751 \ \.
 S 260752 \ \.
@@ -10391,10 +10391,10 @@ S 260755 \ \.
 S 260756 \ \.
 S 260757 \ \.
 S 260758 \ \.
-S 260759 Hamburg ï¿½> Bering
+S 260759 Hamburg –> Bering
 S 260760 Bering Jump Hole
-S 260761 Hamburg ï¿½> Hudson
-S 260762 Hamburg ï¿½> New Berlin
+S 260761 Hamburg –> Hudson
+S 260762 Hamburg –> New Berlin
 S 260763 New Berlin Jump Hole
 S 260764 Frankfurt Jump Hole
 S 260765 \ \.
@@ -10402,73 +10402,73 @@ S 260766 \ \.
 S 260767 \ \.
 S 260768 \ \.
 S 260769 \ \.
-S 260770 Stuttgart ï¿½> Omega-7
-S 260771 Stuttgart ï¿½> Omega-11
+S 260770 Stuttgart –> Omega-7
+S 260771 Stuttgart –> Omega-11
 S 260772 Omega-11 Jump Hole
-S 260773 Stuttgart ï¿½> New Berlin
+S 260773 Stuttgart –> New Berlin
 S 260774 Dresden Jump Hole
 S 260775 \ \.
 S 260776 \ \.
 S 260777 \ \.
 S 260778 \ \.
 S 260779 \ \.
-S 260780 Frankfurt ï¿½> Sigma-13
+S 260780 Frankfurt –> Sigma-13
 S 260781 Sigma-13 Jump Hole
-S 260782 Frankfurt ï¿½> New Berlin
+S 260782 Frankfurt –> New Berlin
 S 260783 Hamburg Jump Hole
 S 260784 Dresden Jump Hole
 S 260785 \ \.
 S 260786 \ \.
 S 260787 \ \.
 S 260788 Omega-11 Jump Hole
-S 260789 Dresden ï¿½> New Berlin
+S 260789 Dresden –> New Berlin
 S 260790 New Berlin Jump Hole
 S 260791 Stuttgart Jump Hole
 S 260792 Frankfurt Jump Hole
 S 260793 \ \.
 S 260794 \ \.
 S 260795 \ \.
-S 260796 Bering ï¿½> Texas
-S 260797 Bering ï¿½> Hamburg
+S 260796 Bering –> Texas
+S 260797 Bering –> Hamburg
 S 260798 Hamburg Jump Hole
 S 260799 \ \.
 S 260800 \ \.
 S 260801 Bering Jump Hole
-S 260802 Hudson ï¿½> Texas
+S 260802 Hudson –> Texas
 S 260803 Texas Jump Hole
-S 260804 Hudson ï¿½> Hamburg
+S 260804 Hudson –> Hamburg
 S 260805 \ \.
 S 260806 \ \.
-S 260807 Magellan ï¿½> Manchester
+S 260807 Magellan –> Manchester
 S 260808 Manchester Jump Hole
 S 260809 Cortez Jump Hole
-S 260810 Magellan ï¿½> New York
-S 260811 Magellan ï¿½> California
+S 260810 Magellan –> New York
+S 260811 Magellan –> California
 S 260812 \ \.
 S 260813 \ \.
-S 260814 Cortez ï¿½> Manchester
+S 260814 Cortez –> Manchester
 S 260815 Magellan Jump Hole
-S 260816 Cortez ï¿½> California
+S 260816 Cortez –> California
 S 260817 California Jump Hole
 S 260818 \ \.
 S 260819 \ \.
 S 260820 Galileo Jump Hole
-S 260821 Kepler ï¿½> Shikoku
-S 260822 Kepler ï¿½> Colorado
+S 260821 Kepler –> Shikoku
+S 260822 Kepler –> Colorado
 S 260823 Colorado Jump Hole
 S 260824 \ \.
 S 260825 \ \.
 S 260826 Kepler Jump Hole
-S 260827 Galileo ï¿½> Shikoku
+S 260827 Galileo –> Shikoku
 S 260828 Shikoku Jump Hole
-S 260829 Galileo ï¿½> Colorado
+S 260829 Galileo –> Colorado
 S 260830 Colorado Jump Hole
 S 260831 Raiden Bend
 S 260832 Reppu Bend
 S 260833 \ \.
-S 260834 Omega-3 ï¿½> Cambridge
+S 260834 Omega-3 –> Cambridge
 S 260835 Omega-5 Jump Hole
-S 260836 Omega-3 ï¿½> Omega-7
+S 260836 Omega-3 –> Omega-7
 S 260837 \ \.
 S 260838 \ \.
 S 260839 \ \.
@@ -10477,53 +10477,53 @@ S 260841 Omega-3 Jump Hole
 S 260842 Omega-7 Jump Hole
 S 260843 Omega-11 Jump Hole
 S 260844 Omega-41 Jump Hole
-S 260845 Omega-7 ï¿½> Omega-3
+S 260845 Omega-7 –> Omega-3
 S 260846 Omega-5 Jump Hole
 S 260847 Omega-11 Jump Hole
-S 260848 Omega-7 ï¿½> Stuttgart
+S 260848 Omega-7 –> Stuttgart
 S 260849 \ \.
 S 260850 \ \.
 S 260851 Omega-5 Jump Hole
 S 260852 Omega-7 Jump Hole
 S 260853 Omega-41 Jump Hole
-S 260854 Omega-11 ï¿½> Stuttgart
+S 260854 Omega-11 –> Stuttgart
 S 260855 Stuttgart Jump Hole
 S 260856 Dresden Jump Hole
 S 260857 Sigma-17 Jump Hole
 S 260858 Sigma-19 Jump Hole
-S 260859 Sigma-13 ï¿½> Honshu
+S 260859 Sigma-13 –> Honshu
 S 260860 Honshu Jump Hole
-S 260861 Sigma-13 ï¿½> Frankfurt
+S 260861 Sigma-13 –> Frankfurt
 S 260862 Frankfurt Jump Hole
 S 260863 \ \.
 S 260864 \ \.
 S 260865 \ \.
 S 260866 Sigma-13 Jump Hole
-S 260867 Sigma-17 ï¿½> Sigma-19
+S 260867 Sigma-17 –> Sigma-19
 S 260868 Sigma-19 Jump Hole
 S 260869 Omicron Theta Jump Hole
 S 260870 Sigma-13 Jump Hole
-S 260871 Sigma-19 ï¿½> Sigma-17
+S 260871 Sigma-19 –> Sigma-17
 S 260872 Sigma-17 Jump Hole
 S 260873 Omicron Beta Jump Hole
-S 260874 Sigma-19 ï¿½> Honshu
+S 260874 Sigma-19 –> Honshu
 S 260875 Honshu Jump Hole
 S 260876 \ \.
 S 260877 Tau-29 Jump Hole
-S 260878 Tau-23 ï¿½> Tau-31
+S 260878 Tau-23 –> Tau-31
 S 260879 Tau-37 Jump Hole
 S 260880 Kyushu Jump Hole
 S 260881 Tau-23 Jump Hole
-S 260882 Tau-29 ï¿½> Tau-31
+S 260882 Tau-29 –> Tau-31
 S 260883 Tau-31 Jump Hole
-S 260884 Tau-29 ï¿½> Kyushu
+S 260884 Tau-29 –> Kyushu
 S 260885 \ \.
 S 260886 \ \.
 S 260887 \ \.
-S 260888 Tau-31 ï¿½> Leeds
+S 260888 Tau-31 –> Leeds
 S 260889 Edinburgh Jump Hole
-S 260890 Tau-31 ï¿½> Tau-23
-S 260891 Tau-31 ï¿½> Tau-29
+S 260890 Tau-31 –> Tau-23
+S 260891 Tau-31 –> Tau-29
 S 260892 Tau-29 Jump Hole
 S 260893 \ \.
 S 260894 Omicron Alpha Jump Hole
@@ -10542,11 +10542,11 @@ S 260906 Tau-37 Jump Hole
 S 260907 Omicron Beta Jump Hole
 S 260908 Omega-41 Jump Hole
 S 260909 Omicron Theta Jump Hole
-S 260910 New York ï¿½> Magellan
-S 260911 New York ï¿½> California
-S 260912 New York ï¿½> Colorado
-S 260913 New York ï¿½> Texas
-S 260914 New York ï¿½> Alaska
+S 260910 New York –> Magellan
+S 260911 New York –> California
+S 260912 New York –> Colorado
+S 260913 New York –> Texas
+S 260914 New York –> Alaska
 S 260915 Colorado Jump Hole
 S 260916 Texas Jump Hole
 S 260917 \ \.
@@ -10561,7 +10561,7 @@ S 260925 \ \.
 S 260926 \ \.
 S 260927 \ \.
 S 260928 \ \.
-S 260929 Alaska ï¿½> New York
+S 260929 Alaska –> New York
 S 260930 \ \.
 S 260931 \ \.
 
@@ -10646,8 +10646,8 @@ S 261140 Planet Hannover
 S 261141 Planet Kiel
 S 261142 Planet Breisgau
 S 261143 Aalen
-S 261144 Planet Mï¿½nchen
-S 261145 Planet Stï¿½hlingen
+S 261144 Planet München
+S 261145 Planet Stühlingen
 S 261146 Planet Atka
 S 261147 Planet Schutz
 S 261148 Planet Hiran
@@ -10683,7 +10683,7 @@ S 261182 Hamburg Docking Ring
 S 261183 Stuttgart Docking Ring
 S 261184 Baden-Baden Docking Ring
 S 261185 Holstein Docking Ring
-S 261186 Curaï¿½ao Docking Ring
+S 261186 Curaçao Docking Ring
 S 261187 Sprague Docking Ring
 S 261188 Kurile Docking Ring
 S 261189 Harris Docking Ring
@@ -10710,7 +10710,7 @@ S 261221 West Dallas Debris Field
 S 261222 North Dallas Debris Field
 S 261223 South Dallas Debris Field
 S 261224 Grande Negra
-S 261225 Pequeï¿½a Negra
+S 261225 Pequeña Negra
 S 261226 Texas Anomaly
 S 261227 Cornwall Asteroid Field
 S 261228 Cumbria Asteroid Field
@@ -10759,14 +10759,14 @@ S 261270 Saarfeld
 S 261271 Alsterfeld
 S 261272 Kielfeld
 S 261273 Nordheide
-S 261274 Sï¿½dheide
+S 261274 Südheide
 S 261275 Ostnebel
 S 261276 Westnebel
 S 261277 Westerwald
 S 261278 Taunusfeld
 S 261279 Weisser Ring
 S 261280 Daumann Lavafeld
-S 261281 Krï¿½ger Lavafeld
+S 261281 Krüger Lavafeld
 S 261282 Giftnebel
 S 261283 Schwefelnebel
 S 261284 Lavafeld
@@ -10792,7 +10792,7 @@ S 261303 Wilkes Ice Field
 S 261304 Hammen Hole
 S 261305 Ebersfelde Cloud
 S 261306 Ebersfelde Cloud
-S 261307 Fï¿½rstenfelde Cloud
+S 261307 Fürstenfelde Cloud
 S 261308 Grubenfeld Cloud
 S 261309 Abgrund
 S 261310 Kraft Fragment
@@ -10820,7 +10820,7 @@ S 261331 Napo Cloud
 S 261332 Orinoco Cloud
 S 261333 Sabana Fragments
 S 261334 Hispania Debris Field
-S 261335 Mahï¿½n Dust Field
+S 261335 Mahón Dust Field
 S 261336 Siniestre Cloud
 S 261337 Tenerife Asteroid Field
 S 261338 Malvada Cloud
@@ -10960,7 +10960,7 @@ S 261750 Monschau
 S 261751 Daumann Fighter
 S 261752 Old Imperial Navy Fighter
 S 261753 Escort of the Kassel
-S 261754 Old Krï¿½ger Storage Container
+S 261754 Old Krüger Storage Container
 S 261755 Robert Fitzgerald
 S 261756 Mongoose
 S 261757 Perez
